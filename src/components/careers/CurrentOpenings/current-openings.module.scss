@@ -1,0 +1,30 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-tabs-container {
+    @include functions.respond(small) {
+        display: grid;
+        gap: 25px;
+        grid-template-columns: minmax(0, 178px) 1fr;
+        align-items: flex-start;
+    }
+}
+
+.tab-navigation {
+    @include functions.respond(mobile) {
+        background: transparent;
+    }
+
+    @include functions.respond(small) {
+        border-radius: var(--border-radius-16);
+        border-right: 0;
+        padding-block: 25px;
+        padding-inline: 30px;
+        position: sticky;
+        top: 120px;
+
+    }
+
+    &__heading {
+        font-weight: var(--fw-600);
+    }
+}

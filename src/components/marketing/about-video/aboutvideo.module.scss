@@ -1,0 +1,91 @@
+.aboutvideo {
+  margin-top: 100px;
+
+  @media screen and (width <= 768px) {
+    margin-top: 50px;
+  }
+
+  h2 {
+    font-size: 36px;
+    margin-bottom: 26px;
+
+    @media screen and (width <= 768px) {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+  }
+
+  ul {
+    padding-right: 20px;
+
+    li {
+      &::before {
+        content: "";
+        background-image: url("../../../../public/svgs/star-icon.svg");
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        left: 0;
+        top: 0;
+        background-repeat: no-repeat;
+        background-size: contain;
+      }
+
+      font-size: 14px;
+      font-weight: 400;
+      color: #777;
+      position: relative;
+      padding-left: 30px;
+      padding-bottom: 17px;
+    }
+  }
+
+  border-radius: 40px;
+
+  video {
+    border-radius: 40px;
+    width: 568px !important;
+    height: 391px !important;
+
+    @media screen and (width <= 768px) {
+      width: 100% !important;
+      height: 100% !important;
+    }
+  }
+
+  .videoimg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: transparent;
+  }
+
+  .videobaner {
+    border-radius: 40px;
+  }
+
+  .bannericon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgb(0 0 0 / 50%);
+    border-radius: 50%;
+    width: 96px;
+    height: 96px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    z-index: 2;
+    box-shadow: -0.73px 0.73px 0.73px -1.46px rgb(255 255 255 / 35%) inset;
+    backdrop-filter: blur(10px);
+
+    @media only screen and (width <=767px){
+      width: 60px;
+      height: 60px;
+    }
+  }
+}

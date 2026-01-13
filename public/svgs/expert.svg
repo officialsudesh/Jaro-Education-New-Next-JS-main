@@ -1,0 +1,41 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.769231" y="0.769231" width="46.4615" height="46.4615" rx="3.23077" fill="#F1F3F7" stroke="#676767" stroke-width="1.53846"/>
+<mask id="mask0_3817_12303" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1" y="1" width="46" height="46">
+<rect x="1.68164" y="1.84961" width="44.6131" height="44.6024" rx="2" fill="#E1E4ED"/>
+</mask>
+<g mask="url(#mask0_3817_12303)">
+<line x1="32.8086" y1="-2.18557e-08" x2="32.8086" y2="50.0481" stroke="#F0F0F0"/>
+<line x1="41.1152" y1="-2.18557e-08" x2="41.1152" y2="50.0481" stroke="#F0F0F0"/>
+<line x1="24.5" y1="-2.18557e-08" x2="24.5" y2="50.0481" stroke="#F0F0F0"/>
+<line x1="7.88477" y1="-2.18557e-08" x2="7.88477" y2="50.0481" stroke="#F0F0F0"/>
+<line x1="16.1934" y1="-2.18557e-08" x2="16.1934" y2="50.0481" stroke="#F0F0F0"/>
+<line x1="-1.02344" y1="16.2166" x2="49.0246" y2="16.2166" stroke="#F0F0F0"/>
+<line x1="-1.02344" y1="7.90918" x2="49.0246" y2="7.90918" stroke="#F0F0F0"/>
+<line x1="-1.02344" y1="24.5243" x2="49.0246" y2="24.5243" stroke="#F0F0F0"/>
+<line x1="-1.02344" y1="41.1396" x2="49.0246" y2="41.1396" stroke="#F0F0F0"/>
+<line x1="-1.02344" y1="32.832" x2="49.0246" y2="32.832" stroke="#F0F0F0"/>
+<rect x="0.751953" y="0.875" width="46.322" height="46.3109" rx="3" fill="url(#paint0_radial_3817_12303)"/>
+<g filter="url(#filter0_d_3817_12303)">
+<rect x="13.7402" y="16.1885" width="20.3778" height="18.0419" fill="white"/>
+<path d="M12.8027 30.3292L17.0446 24.9333C18.2474 23.4032 20.5483 23.3532 21.8165 24.8295L25.5459 29.1707M22.3253 25.4219C23.9274 23.3841 26.1596 20.4969 26.3049 20.3091C26.31 20.3024 26.315 20.296 26.3202 20.2894C27.5253 18.7692 29.8188 18.7226 31.0843 20.1956L34.8136 24.5368M15.892 35.3492H32.1105C33.8167 35.3492 35.1998 33.9662 35.1998 32.26V16.0414C35.1998 14.3353 33.8167 12.9521 32.1105 12.9521H15.892C14.1858 12.9521 12.8027 14.3353 12.8027 16.0414V32.26C12.8027 33.9662 14.1858 35.3492 15.892 35.3492Z" fill="white"/>
+<path d="M12.8027 30.3292L17.0446 24.9333C18.2474 23.4032 20.5483 23.3532 21.8165 24.8295L25.5459 29.1707M22.3253 25.4219C23.9274 23.3841 26.1596 20.4969 26.3049 20.3091C26.31 20.3024 26.315 20.296 26.3202 20.2894C27.5253 18.7692 29.8188 18.7226 31.0843 20.1956L34.8136 24.5368M15.892 35.3492H32.1105C33.8167 35.3492 35.1998 33.9662 35.1998 32.26V16.0414C35.1998 14.3353 33.8167 12.9521 32.1105 12.9521H15.892C14.1858 12.9521 12.8027 14.3353 12.8027 16.0414V32.26C12.8027 33.9662 14.1858 35.3492 15.892 35.3492Z" stroke="#676767" stroke-width="1.23077" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.6174 34.7288H15.7584H15.3613C14.2568 34.7288 13.3613 33.8334 13.3613 32.7288V31.2222C13.3613 30.7643 13.5185 30.3202 13.8065 29.9642L17.927 24.8712C18.7123 23.9006 20.185 23.8787 20.9987 24.8255L25.086 29.5814C25.2375 29.7577 25.4757 29.833 25.701 29.7757C26.143 29.6634 26.3113 29.1244 26.0117 28.7805L23.0967 25.4338L27.1303 20.2429C27.9003 19.2521 29.3819 19.2068 30.211 20.1488L34.6174 25.1556V32.7288C34.6174 33.8334 33.7219 34.7288 32.6174 34.7288Z" fill="#E1E4ED"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_3817_12303" x="8.1875" y="9.33679" width="31.6274" height="31.6278" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0969792 0 0 0 0 0.127894 0 0 0 0 0.2375 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3817_12303"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3817_12303" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_3817_12303" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(23.913 24.0305) rotate(90) scale(23.1555 23.161)">
+<stop stop-color="#F6FAFD" stop-opacity="0.28"/>
+<stop offset="1" stop-color="#F6FAFD"/>
+</radialGradient>
+</defs>
+</svg>

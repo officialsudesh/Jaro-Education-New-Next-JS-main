@@ -1,0 +1,110 @@
+.upskills .text_wrap {
+  background-color: var(--blue);
+  border-radius: 24px;
+  padding-block: 60px;
+}
+.upskills .text_wrap h4 {
+  color: var(--white);
+  font-family: var(--raleway-variable);
+}
+.upskills .text_wrap h4 span {
+  color: var(--yellow);
+}
+@media screen and (max-width: 768px) {
+  .upskills .text_wrap h4 {
+    font-size: 24px;
+    padding-inline: 50px;
+  }
+}
+.upskills .text_wrap .subtxt {
+  color: var(--white);
+}
+@media screen and (max-width: 768px) {
+  .upskills .text_wrap .subtxt {
+    font-size: 16px;
+  }
+}
+.upskills .text_wrap .b_left {
+  position: relative;
+  z-index: 2;
+}
+.upskills .text_wrap .b_left::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  bottom: 0px;
+  left: 48%;
+  height: 94px;
+  z-index: -1;
+  border-left: 2px dashed var(--yellow) !important;
+}
+@media screen and (max-width: 420px) {
+  .upskills .text_wrap .b_left::before {
+    height: 120px;
+  }
+}
+.upskills .text_wrap .b_left:last-child::before {
+  content: none;
+}
+.upskills .text_wrap .d_card {
+  padding: 16px;
+}
+.upskills .text_wrap .d_card .quote {
+  color: var(--white);
+  margin-bottom: 6px;
+}
+@media screen and (max-width: 768px) {
+  .upskills .text_wrap .d_card .quote {
+    font-size: 14px;
+  }
+}
+.upskills .text_wrap .d_card .quote_sub {
+  color: var(--white);
+  font-weight: var(--fw-300);
+  font-family: var(--poppins-light);
+}
+@media screen and (max-width: 768px) {
+  .upskills .text_wrap .d_card .quote_sub {
+    font-size: 12px;
+  }
+}
+.upskills .text_wrap .markers {
+  border-radius: 50%;
+  background: var(--yellow);
+  height: 24px;
+  width: 24px;
+  color: #000;
+  font-size: 14px;
+}
+.upskills .text_wrap a[aria-selected=true] .d_card {
+  border-radius: 24px 0px 0px 24px;
+  border: 1px solid #dee5f6;
+  background: #ffe043;
+  box-shadow: 0px 0px 60px 0px rgba(0, 41, 166, 0.15);
+  padding: 16px;
+}
+.upskills .text_wrap a[aria-selected=true] .d_card .quote {
+  color: #000;
+  margin-bottom: 6px;
+}
+@media screen and (max-width: 768px) {
+  .upskills .text_wrap a[aria-selected=true] .d_card .quote {
+    font-size: 14px;
+  }
+}
+.upskills .text_wrap a[aria-selected=true] .d_card .quote_sub {
+  color: #616161;
+}
+@media screen and (max-width: 768px) {
+  .upskills .text_wrap a[aria-selected=true] .d_card .quote_sub {
+    font-size: 12px;
+  }
+}
+.upskills .text_wrap a[aria-selected=true] .markers {
+  border-radius: 50%;
+  background: var(--white);
+  height: 24px;
+  width: 24px;
+  color: #000;
+  font-size: 14px;
+}/*# sourceMappingURL=upskills.module.css.map */

@@ -1,0 +1,290 @@
+
+
+  .ourStroyPattern{
+        background-image: url("../../../../public/images/our-story-pattern.png");
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+        border-radius: 32px;
+        padding: 72px 80px;
+
+        @media only screen and (width <=991px) {
+          display: none;
+        }
+  }
+
+  
+.ourStory{
+   h5{
+    color: #2A2A2A;
+    font-size: 36px;
+    font-weight: 500;
+    text-transform: capitalize;
+    margin-bottom: 40px;
+
+     @media only screen and (width <=767px) {
+          margin-bottom: 20px;
+        }
+  }
+
+}
+
+/* Timeline Container */
+.timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+}
+
+.timeline { 
+  position: relative;
+  list-style: none;
+  height: 550px;
+}
+
+/* Middle Horizontal Line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: unset;
+  left: 0;
+  width: 100%;
+  height: 250px;
+  background-image: url('../../../../public//images/story-pattern.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+
+
+/* Each Timeline Item */
+.timeline li { 
+  margin: 0 40px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Ensure YearDot Stays on a Straight Line */
+.yearDot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 10px solid #FFF;
+  background-color: var(--Torea-Bay-900, #0029A6);
+  box-shadow: 0 4px 28px 0 #000 inset, 0 0 60px 0 rgb(0 41 166 / 15%);
+  width: 155px;
+  height: 155px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s all ease;
+  perspective: 800px;
+
+  span {
+    font-size: 40px;
+    color: #FFCF24;
+    font-weight: 700;
+    font-family: 'poppins-700';
+    transition: 0.5s all ease;
+  }
+
+  &:hover{
+    background-color: #FFCF24;
+    color: #000;
+    box-shadow: unset;
+    
+      span{
+        color: #000;
+      }
+  }
+
+ // .diamondIcon{
+    //   opacity: 0;
+    //   display: none;
+    //   transition: 0.3s all ease;
+     
+    // }
+
+    // &:hover{
+    //   background-color:#FFCF24;
+    //   box-shadow: none;
+    //   span{
+    //      opacity: 0;
+    //      display: none;
+    //      transition: 0.3s all ease;
+    //   }
+    //   .diamondIcon{
+    //     opacity: 1;
+    //     display: block;
+    //     background-size: contain;
+    //     animation: verticalSpin 1.2s linear infinite;
+    //     transform-origin: center;
+    //   }
+     
+    // }
+   
+}
+
+ .eventBox{
+  h6{
+    color:  #0029A6;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: var(--raleway-ff);
+    text-align: center;
+    margin-bottom: 16px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    min-height: 58px;
+    max-height: 58px;
+}
+
+p{
+    color: #58595C;
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    display: -webkit-box;
+    line-clamp: 5;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    min-height: 90px;
+    max-height: 90px;
+}
+ }
+
+/* Event Box Alternating Above & Below */
+.topAlign .eventBox {
+  position: absolute;
+   top: 150px;
+   width: 220px;
+   text-align: center;
+
+}
+
+.bottomAlign .eventBox {
+  position: absolute;
+   bottom: 150px;
+    width: 220px;
+   text-align: center;
+}
+
+
+@keyframes verticalSpin {
+  from {
+    transform: rotateY(0deg);
+  }
+
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+// responsive
+.ourStoryResponsive{
+  display: none;
+
+    @media only screen and (width <=991px){
+      display: block;
+      position: relative;
+      z-index: 0;
+
+      &::before{
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 60%;
+        height: 600px;
+        border-radius: 50%;
+        background: radial-gradient(circle at top right, #e5f4ff 50%, transparent 50%);
+        filter: blur(66px);
+        z-index: -1;
+      }
+
+      &::after{
+        content: '';
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 60%;
+        height: 600px;
+        border-radius: 50%;
+        background: radial-gradient(circle at top right, #e5f4ff 50%, transparent 50%);
+        filter: blur(66px);
+        z-index: -1;
+      }
+    }
+
+    .timlineArea{
+      position: relative;
+
+          &::before{
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 6px;
+          width: 5px;
+          height: 100%;
+          border-radius: 8px;
+          background-color:#0029A6 ;
+        }
+
+     .timelineContent{
+        position: relative;
+        padding:16px 0  0 32px;
+        margin: 0 0 40px 10px;
+        max-width: 300px;
+
+        &:last-child{
+          margin-bottom: 0;
+        }
+
+         &::before{
+          content: '';
+          position: absolute;
+          top: 30px;
+          left: -12px;
+          width: 22px;
+          height: 22px;
+          background-color:#0029A6 ;
+          border-radius: 50%;
+        }
+
+        span{
+          color: #FFCF24;
+          font-size: 32px;
+          font-weight: 600;
+          font-family: var(--raleway-ff);
+          display: block;
+        }
+
+        h6{
+          color: #0029A6;
+          font-size: 24px;
+          font-family: var(--raleway-ff);
+          font-weight: 600;
+          margin: 16px 0 10px;
+        }
+
+        p{
+          color: #333;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.6; 
+        }
+
+     }
+    }
+}

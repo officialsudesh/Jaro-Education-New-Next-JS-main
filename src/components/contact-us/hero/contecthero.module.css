@@ -1,0 +1,8 @@
+.content h1 span {
+  color: var(--blue);
+}
+@media screen and (max-width: 768px) {
+  .content p {
+    font-size: 18px;
+  }
+}/*# sourceMappingURL=contecthero.module.css.map */

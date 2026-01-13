@@ -1,0 +1,103 @@
+@use "../../styles/customStyles/functions";
+
+.jar-tabs-overide {
+    .nav-link{
+        color: #B0B0B0;
+        border: none;
+        border-bottom: 2px solid transparent;
+        padding-bottom: 1rem;
+        padding-inline: 1.5rem;
+
+        &.active {
+            background-color: transparent;
+            color: var(--blue);
+            border-bottom: 2px solid var(--blue);
+        }
+    }
+
+    &--vr {
+        display: flex;
+        gap: 10px;
+        border-bottom: 0;
+
+        @include functions.respond(mobile) {
+            white-space: nowrap;
+            overflow-x: auto;
+            flex-wrap: nowrap;
+            scrollbar-width: none;
+        }
+
+        @include functions.respond(small) {
+            gap: 15px;
+            border-right: 1px solid #DFE1E6;
+        }
+
+        li {
+            display: inline-block;
+            width: 100%;
+            border-radius: 0;
+            font-size: 14px;
+            line-height: 22px;
+        }
+
+        .nav-link{
+            border-bottom: none !important;
+            padding-left: 0;
+            width: 100%;
+            text-align: start;
+            color: #1A202C;
+            position: relative;
+            background: transparent;
+            border: none;
+            padding-block: 1rem;
+
+            @include functions.respond(small) {
+                &::after {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    height: 100%;
+                    width: 4px;
+                    right: -1px;
+                    transform: translate(50%);
+                }
+            }
+            
+            &.active {
+                color: #1A202C;
+                border-radius: 0;
+                background: transparent;
+
+                &::after {
+                    background: var(--redf6);
+                }
+            }
+        }
+    }
+}
+
+// opening tabs
+
+.jar-tabs-openings {
+    .nav-link {
+        padding-block: 0.5rem;
+        font-size: 16px;
+        padding-inline: 18px;
+
+        &.active{
+            color: #0029A6;
+            font-weight: var(--fw-600);
+
+        @include functions.respond(small) {
+            padding-inline: 25px;
+
+                &::after {
+                    left: -2px;
+                    right: inherit;
+                    background: #0029A6;
+                    border-radius: 2px;
+                }
+            }
+        }
+    }
+}

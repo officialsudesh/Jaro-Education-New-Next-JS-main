@@ -1,0 +1,45 @@
+// break points
+
+@mixin respond($breakpoint) {
+    @if $breakpoint == mobile {
+        @media (width <= 767px) {
+            @content;
+        }
+    }
+
+    @if $breakpoint == tablet {
+        @media (width <= 991px) {
+            @content;
+        }
+    }
+
+    @if $breakpoint == small {
+        @media (width >= 768px) {
+            @content;
+        }
+    }
+
+    @if $breakpoint == medium {
+        @media (width >= 992px) {
+            @content;
+        }
+    }
+
+    @if $breakpoint == large {
+        @media (width >= 1200px) {
+            @content;
+        }
+    }
+
+    @if $breakpoint == xl {
+        @media (width >= 1600px) {
+            @content;
+        }
+    }
+
+    @if $breakpoint == extralarge {
+        @media (width >= 1700px) {
+            @content;
+        }
+    }
+}

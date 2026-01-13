@@ -1,0 +1,74 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-structure-grid {
+    display: grid;
+    gap: 25px;
+
+    @include functions.respond(small) {
+        gap: 40px;
+        grid-template-columns: minmax(0, 333px) 1fr;
+    }
+
+    &__left {
+        ul {
+            gap: 15px !important;
+
+            li{
+                list-style: none;
+            }
+        }
+    }
+}
+
+.jar-fee-fig {
+    @include functions.respond(small) {
+        height: 100%;
+
+        img {
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}
+
+.jar-cards-group {
+    display: grid;
+    gap: 15px;
+
+    @include functions.respond(small) {
+        gap: 25px;
+        grid-template-columns: minmax(0, 340px) 1fr;
+    }
+
+    @media only screen and (width >= 769px) and (width <= 1200px) {
+        grid-template-columns: minmax(0, 270px) 1fr;
+      }      
+}
+
+.jar-cardprice {
+    padding: 1.2rem;
+    color: var(--bg_black);
+
+    @include functions.respond(small) {
+        padding: 2rem 1.8rem;
+        text-align: center;
+    }
+
+    p{
+        font-size: 20px;
+        margin-bottom: 4px;
+
+        @include functions.respond(mobile) {
+            font-size: 16px;
+        }
+    }
+
+    &__text {
+        color: #6B6A6A;
+        font-size: 20px;
+
+        @include functions.respond(mobile) {
+            font-size: 16px;
+        }
+    }
+}

@@ -1,0 +1,223 @@
+.filters {
+  border-radius: 20px;
+  border: 1px solid rgb(0 0 0 / 10%);
+  padding: 16px;
+
+  @media screen and (width <= 992px) {
+    .fs-20 {
+      font-size: 20px;
+    }
+
+    position: unset !important;
+    max-height: 56px !important;
+    overflow-y: hidden !important;
+    transition: all 0.5s ease;
+
+    &.expandedFilter {
+      max-height: fit-content !important;
+    }
+  }
+
+  .showpoint {
+    color: #545760;
+  }
+
+  .checkboxes {
+    margin-bottom: 12px;
+
+    .temrs {
+      font-family: var(--poppins-regular) !important;
+      color: #545760;
+      font-size: 14px;
+    }
+
+    input[type="checkbox"] {
+      height: 22px;
+      width: 22px;
+      border-color: #545760;
+      margin-top: 0;
+
+      &:checked {
+        background-color: var(--white);
+        background-image: url("../../../public/svgs/checktik.svg");
+        background-size: 10px;
+        border-color: #545760;
+      }
+
+      &:focus {
+        outline: none;
+        border-color: #545760;
+      }
+    }
+
+    .label-check {
+      color: #545760;
+      font-size: 14px;
+      font-family: var(--poppins-regular);
+      line-height: 165%;
+    }
+  }
+
+  .border-input {
+    border: 1px solid #b1b1b1;
+    border-radius: 8px;
+
+    .form-control {
+      font-size: 14px;
+      padding: 8px 16px;
+    }
+  }
+}
+
+.tabs-footer {
+  p {
+    color: var(--blue);
+  }
+
+  .paginations {
+    a {
+      color: #000;
+    }
+
+    span {
+      font-size: 16px;
+      height: 40px;
+      width: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #000;
+
+      &.active {
+        border-radius: 50%;
+        color: var(--white);
+        background-color: var(--blue);
+        font-family: var(--poppins-bold);
+      }
+    }
+  }
+}
+
+.filter-card-tabs {
+  position: relative;
+
+  .sorting-dd {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    @media screen and (width <= 768px) {
+      max-width: 100%;
+      width: 100%;
+      top: 78px;
+    }
+
+    .dropdown {
+      .btn {
+        border-radius: 32px;
+        border: 1px solid #e6e6e6;
+        background: var(--white);
+        color: #737373;
+        font-family: var(--poppins-regular);
+        font-size: 16px;
+        line-height: 20px;
+        letter-spacing: 0.16px;
+        padding: 16px 32px;
+        max-width: 100%;
+        width: 100%;
+      }
+
+      .dropdown-menu {
+        width: 100%;
+        max-width: 100%;
+      }
+    }
+  }
+
+  .nav-tabs {
+    @media screen and (width <= 768px) {
+      padding-bottom: 68px;
+      overflow-x: auto;
+      white-space: nowrap;
+      flex-wrap: nowrap;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    .nav-item {
+      .nav-link {
+        color: rgb(0 0 0 / 55%);
+        font-size: 14px;
+        font-family: var(--poppins-regular);
+        border: 0;
+        padding: 16px 30px !important;
+
+        @media screen and (width <= 768px) {
+          padding: 16px !important;
+        }
+
+        &.active {
+          color: var(--blue);
+          border-bottom: 2px solid var(--blue);
+        }
+      }
+    }
+  }
+}
+
+.hr-line {
+  margin: 24px auto;
+  border-top: 1px solid rgb(0 0 0 / 10%);
+}
+
+.input-search-free {
+  input {
+    border-radius: 50%;
+    height: 54px;
+  }
+
+  @media screen and (width <= 767px) {
+    width: 100%;
+  }
+}
+
+.filters-all {
+  overflow: auto;
+  max-height: calc(100vh - 98px);
+  position: sticky;
+  top: 100px;
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+
+.clrgry {
+  color: #545760;
+}
+
+.results-tags {
+  .tags-chip {
+    border-radius: 24px;
+    padding: 12px 24px;
+    border: 1px solid #545760;
+    display: inline-block;
+    cursor: pointer;
+
+    span {
+      font-size: 14px;
+    }
+
+    @media screen and (width <= 768px) {
+      padding: 8px 12px;
+
+      span {
+        font-size: 12px;
+      }
+    }
+  }
+}

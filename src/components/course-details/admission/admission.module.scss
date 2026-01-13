@@ -1,0 +1,81 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-recbox {
+  background: var(--white);
+  padding: 2.2rem 2.5rem;
+  border-radius: 204px;
+  box-shadow: 0 0 30px 0 #0029a61a;
+
+  @include functions.respond(mobile) {
+    max-width: 183px;
+    margin: 0 auto;
+  }
+}
+
+.jar-number-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 0;
+
+  @include functions.respond(mobile) {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  @include functions.respond(small) {
+    gap: 20px;
+  }
+
+  &__item {
+    height: 115px;
+    width: 115px;
+    border-radius: 50%;
+    background: #000;
+    backdrop-filter: blur(15px);
+    flex-direction: column;
+    padding: 1rem;
+
+    @include functions.respond(small) {
+      height: 145px;
+      width: 145px;
+    }
+  }
+
+  &__des {
+    color: var(--white);
+    font-size: 12px;
+    line-height: 16px;
+  }
+}
+
+.jar-number {
+  font-size: 32px;
+  line-height: 44px;
+  color: var(--yellow);
+}
+
+.jar-sectiontitle {
+  @include functions.respond(mobile) {
+    font-size: 20px;
+    line-height: 34px;
+  }
+}
+
+.jar-sectionheading {
+  font-size: 24px;
+  font-weight: 400;
+
+  @include functions.respond(mobile) {
+    font-size: 18px;
+    line-height: 44px;
+    margin: 0;
+  }
+}
+
+.jar-process-heading {
+  @include functions.respond(mobile) {
+    font-size: 20px;
+    line-height: 170%;
+  }
+}

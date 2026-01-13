@@ -1,0 +1,33 @@
+.OfferEnds{
+    border-radius: 20px;
+    border: 1.2px solid #DEE5F6;
+    background: #FFF;
+    box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+    padding: 16px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 1px;
+    z-index: 1000;
+
+    @media only screen and (width <=767px){
+      border-radius: 0;
+      padding: 20px;
+    }
+
+    h5{
+        font-size: 32px;
+        color:  #0029A6;
+        font-weight: 500;
+
+        @media only screen and (width <=767px){
+            font-size: 18px;
+            margin-bottom: 16px;
+        }
+
+        // span{
+        //     text-decoration: line-through;
+        // }
+    }
+
+}

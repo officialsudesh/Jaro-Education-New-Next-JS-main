@@ -1,0 +1,169 @@
+.jaroSection {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+@media (min-width: 768px) {
+  .jaroSection {
+    max-height: 100%;
+    height: 630px;
+  }
+}
+
+.counterlogowrap {
+  height: 343px;
+  width: 343px;
+  background: var(--white);
+  box-shadow: 27.44px 44.59px 37.73px 0px rgba(0, 41, 166, 0.15);
+  border: 0.858px solid #DEE5F6;
+  border-radius: 50%;
+}
+@media (max-width: 767px) {
+  .counterlogowrap {
+    margin: 450px 0;
+  }
+}
+
+.counterItem {
+  border-radius: 92px;
+  border: 0.5px solid #DEE5F6;
+  background: rgba(255, 255, 255, 0.2);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  width: 120px;
+  height: 78px;
+  position: absolute;
+  z-index: 1;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+  cursor: pointer;
+}
+@media (min-width: 768px) {
+  .counterItem {
+    width: 135px;
+    height: 102px;
+  }
+}
+.counterItem:first-child {
+  top: 35%;
+  transform: translate(0%, -50%);
+}
+@media (max-width: 767px) {
+  .counterItem:first-child {
+    left: -10px;
+  }
+}
+@media (min-width: 768px) {
+  .counterItem:first-child {
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+.counterItem:nth-child(2) {
+  right: 40px;
+  transform: translate(50%, -50%);
+  top: 70px;
+}
+@media (min-width: 768px) {
+  .counterItem:nth-child(2) {
+    right: 20px;
+    top: 40%;
+  }
+}
+.counterItem:last-child {
+  bottom: 30px;
+  transform: translate(-50%, 50%);
+  right: -50px;
+}
+@media (min-width: 768px) {
+  .counterItem:last-child {
+    bottom: 0%;
+  }
+}
+.counterItem:is(:hover) {
+  background: var(--blue) !important;
+  color: var(--white);
+}
+.counterItem:is(:hover) .counterValue {
+  color: var(--vivid_yellow);
+}
+
+.counterLabel {
+  font-size: 10px;
+  line-height: 150%;
+}
+@media (max-width: 767px) {
+  .counterLabel {
+    padding: 0 20px;
+  }
+}
+
+.counterValue {
+  color: var(--blue);
+}
+
+.counterSection {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+}
+
+.text-cardgroup {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 90%;
+  margin: 0 auto;
+}
+@media (min-width: 768px) {
+  .text-cardgroup {
+    top: 100px;
+    grid-template-columns: repeat(2, minmax(0, 320px));
+  }
+}
+
+.text-card {
+  padding: 30px;
+  box-shadow: 16px 16px 60px 0px rgba(0, 41, 166, 0.15);
+  border: 1px solid #DEE5F6;
+  border-radius: 30px;
+  background: var(--white);
+}
+@media (max-width: 767px) {
+  .text-card {
+    position: absolute;
+  }
+  .text-card:first-child {
+    top: 0;
+  }
+  .text-card:nth-child(2) {
+    top: 200px;
+  }
+  .text-card:nth-child(3) {
+    bottom: 250px;
+  }
+  .text-card:last-child {
+    bottom: 100px;
+  }
+}
+@media (min-width: 768px) {
+  .text-card {
+    padding: 32px;
+  }
+}
+
+.text-card-cnt {
+  line-height: 160%;
+}
+
+.jar-logocontainer {
+  position: relative;
+  right: 20px;
+}/*# sourceMappingURL=JaroEducation.module.css.map */

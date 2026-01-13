@@ -1,0 +1,47 @@
+.ripplwrapper {
+  position: absolute;
+  top: 57%;
+  left: 54%;
+}
+
+.ripple {
+  height: 1px;
+  width: 1px;
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  border-radius: 50%;
+
+  //   border: 2px solid rgba(0, 41, 166, 0.3); // Subtle border
+  background: radial-gradient(
+    76.89% 50% at 50% 50%,
+    rgb(0 41 166 / 0%) 0%,
+    rgb(0 41 166 / 20%) 19%,
+    rgb(0 41 166 / 10%) 100%
+  ); // Gradient effect
+
+  transform: translate3d(-50%, 50%, 0);
+  animation-name: ripple;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-out;
+  will-change: transform, opacity;
+}
+
+@for $i from 1 through 6 {
+  .ripple-#{$i} {
+    animation-delay: #{$i}s;
+  }
+}
+
+@keyframes ripple {
+  0% {
+    transform: translate3d(-50%, 50%, 0) scale(0);
+    opacity: 0.33;
+  }
+
+  100% {
+    transform: translate3d(-50%, 50%, 0) scale(2000);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,16 @@
+.salaryprofle .salaryproflebgs {
+  padding: 60px 32px;
+  background-color: #E5F4FF;
+  border-radius: 32px;
+}
+.salaryprofle .salaryproflebgs .rows:last-child .cols {
+  padding-left: 60px;
+  border-left: 1px solid #D1D1D1;
+}
+@media screen and (max-width: 768px) {
+  .salaryprofle .salaryproflebgs .rows:last-child .cols {
+    border: 0;
+    margin-top: 29px;
+    padding-left: 0;
+  }
+}/*# sourceMappingURL=salaryprofile.module.css.map */

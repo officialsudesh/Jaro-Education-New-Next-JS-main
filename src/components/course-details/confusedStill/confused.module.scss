@@ -1,0 +1,27 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-cardrec {
+    display: grid;
+    background: #E5F4FF;
+    padding: 2rem 1.5rem;
+    gap: 25px;
+
+    @include functions.respond(small) {
+        gap: 50px;
+        grid-template-columns: 1fr minmax(0, 453px);
+        padding: 3rem 3.5rem;
+        align-items: center;
+    }
+
+    &__fig {
+       img {
+            object-fit: contain;
+            height: 350px;
+            border-radius: 18px;
+
+            @include functions.respond(mobile) {
+                height: 100%;
+            }
+       }
+    }
+}

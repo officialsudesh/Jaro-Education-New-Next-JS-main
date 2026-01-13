@@ -1,0 +1,10 @@
+.parnters {
+  // padding-block: 48px;
+  border-radius: 32px;
+
+  // background: #fbfbfb;
+  @media screen and (width <= 768px) {
+    // padding-block: 40px;
+    border-radius: 0;
+  }
+}

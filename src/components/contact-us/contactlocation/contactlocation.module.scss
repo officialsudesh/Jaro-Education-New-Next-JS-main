@@ -1,0 +1,36 @@
+.contactlocation {
+  position: sticky;
+  top: 120px;
+
+  @media screen and (width <= 768px) {
+    position: unset;
+  }
+
+  &__content {
+    @media screen and (width <= 768px) {
+      p {
+        font-size: 16px;
+      }
+    }
+
+    .fs_72 {
+      font-size: 62px;
+      color: #000;
+      font-family: var(--raleway-ff);
+      font-weight: var(--fw-700);
+
+      @media screen and (width <= 768px) {
+        font-size: 32px;
+        font-weight: var(--fw-600);
+      }
+    }
+  }
+
+  .infolocation {
+    p {
+      @media screen and (width <= 768px) {
+        font-size: 12px;
+      }
+    }
+  }
+}

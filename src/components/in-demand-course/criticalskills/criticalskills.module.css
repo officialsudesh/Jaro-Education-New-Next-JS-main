@@ -1,0 +1,64 @@
+.path_posible {
+  position: relative;
+  padding-top: 100px;
+}
+.path_posible::after {
+  content: "";
+  border-radius: 813px;
+  background: rgba(229, 244, 255, 0.5);
+  filter: blur(66px);
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 813px;
+  height: 813px;
+  z-index: -1;
+}
+@media screen and (max-width: 768px) {
+  .path_posible::after {
+    display: none;
+  }
+}
+@media screen and (max-width: 768px) {
+  .path_posible {
+    padding-top: 0;
+  }
+}
+.path_posible h2 {
+  font-size: 36px;
+  color: #263238;
+}
+@media screen and (max-width: 768px) {
+  .path_posible h2 {
+    font-size: 24px;
+  }
+}
+.path_posible .mini_row {
+  gap: 20px;
+}
+@media screen and (max-width: 768px) {
+  .path_posible .mini_row {
+    margin: 0 14px;
+  }
+}
+.path_posible .mini_row .mini_col {
+  min-width: 225px;
+  padding: 0 !important;
+}
+.path_posible a {
+  font-weight: 400;
+  color: #323232;
+}
+.path_posible p {
+  font-size: 14px;
+  border-radius: 32px;
+  border: 1px solid #A0A0A0;
+  padding: 10px 32px;
+  text-align: center;
+  color: #263238;
+}
+@media screen and (max-width: 768px) {
+  .path_posible p {
+    padding: 10px 70px;
+  }
+}/*# sourceMappingURL=criticalskills.module.css.map */

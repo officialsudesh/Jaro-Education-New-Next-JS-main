@@ -1,0 +1,124 @@
+.upskills {
+  .text_wrap {
+    background-color: var(--blue);
+    border-radius: 24px;
+    padding-block: 60px;
+
+    h4 {
+      color: var(--white);
+      font-family: var(--raleway-variable);
+
+      span {
+        color: var(--yellow);
+      }
+
+      @media screen and (width <= 768px) {
+        font-size: 24px;
+        padding-inline: 50px;
+      }
+    }
+
+    .subtxt {
+      color: var(--white);
+
+      @media screen and (width <= 768px) {
+        font-size: 16px;
+      }
+    }
+
+    .b_left {
+      position: relative;
+      z-index: 2;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 100%;
+        bottom: 0;
+        left: 48%;
+        height: 94px;
+        z-index: -1;
+        border-left: 2px dashed var(--yellow) !important;
+
+        @media screen and (width <= 420px) {
+          height: 120px;
+        }
+      }
+
+      &:last-child {
+        &::before {
+          //   height: 50px;
+          content: none;
+        }
+      }
+    }
+
+    .d_card {
+      padding: 16px;
+
+      .quote {
+        color: var(--white);
+        margin-bottom: 6px;
+
+        @media screen and (width <= 768px) {
+          font-size: 14px;
+        }
+      }
+
+      .quote_sub {
+        color: var(--white);
+        font-weight: var(--fw-300);
+        font-family: var(--poppins-light);
+
+        @media screen and (width <= 768px) {
+          font-size: 12px;
+        }
+      }
+    }
+
+    .markers {
+      border-radius: 50%;
+      background: var(--yellow);
+      height: 24px;
+      width: 24px;
+      color: #000;
+      font-size: 14px;
+    }
+
+    a[aria-selected="true"] {
+      .d_card {
+        border-radius: 24px 0 0 24px;
+        border: 1px solid #dee5f6;
+        background: #ffe043;
+        box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+        padding: 16px;
+
+        .quote {
+          color: #000;
+          margin-bottom: 6px;
+
+          @media screen and (width <= 768px) {
+            font-size: 14px;
+          }
+        }
+
+        .quote_sub {
+          color: #616161;
+
+          @media screen and (width <= 768px) {
+            font-size: 12px;
+          }
+        }
+      }
+
+      .markers {
+        border-radius: 50%;
+        background: var(--white);
+        height: 24px;
+        width: 24px;
+        color: #000;
+        font-size: 14px;
+      }
+    }
+  }
+}

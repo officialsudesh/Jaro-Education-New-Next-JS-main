@@ -1,0 +1,8 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-section-des {
+    @include functions.respond(mobile) {
+        font-size: 14px;
+        line-height: 22px;
+    }
+}

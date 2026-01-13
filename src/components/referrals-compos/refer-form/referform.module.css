@@ -1,0 +1,127 @@
+.refForm .refImg {
+  position: relative;
+}
+.refForm .refImg .refcontent {
+  position: absolute;
+  top: 54px;
+  width: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding-inline: 54px;
+}
+.refForm .refImg .refcontent h4 {
+  color: var(--white);
+}
+@media screen and (max-width: 768px) {
+  .refForm .refImg .refcontent h4 {
+    font-size: 24px;
+  }
+}
+.refForm .refImg .refcontent h4 span {
+  color: var(--yellow);
+}
+.refForm .refImg .refcontent p {
+  color: #f6f6f6;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  margin-top: 12px;
+}
+.refForm .err {
+  color: rgb(184, 9, 9);
+  font-size: 12px;
+}
+.refForm .formheadings {
+  padding-inline: 40px;
+}
+@media screen and (max-width: 768px) {
+  .refForm .formheadings {
+    padding-inline: 16px;
+  }
+}
+.refForm .formheadings .hr_line {
+  border-top: 1px solid #e7e7e7;
+  padding-top: 40px;
+  margin-top: 40px;
+}
+.refForm .formheadings h4 {
+  color: #000;
+  font-size: 64px;
+  line-height: 140%;
+}
+@media screen and (max-width: 768px) {
+  .refForm .formheadings h4 {
+    font-size: 24px;
+  }
+}
+
+.select_domain {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0;
+}
+@media screen and (max-width: 767px) {
+  .select_domain {
+    display: block;
+  }
+}
+.select_domain h6 {
+  font-size: 20px;
+  font-weight: 300;
+  font-style: italic;
+  color: #000;
+  width: 100%;
+}
+@media screen and (max-width: 767px) {
+  .select_domain h6 {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+}
+.select_domain .select_category {
+  width: 80%;
+  border-radius: 32px;
+  border: 1px solid #e6e6e6;
+  background-color: #fff;
+  padding: 12px 32px;
+  position: relative;
+}
+@media screen and (max-width: 767px) {
+  .select_domain .select_category {
+    width: 100%;
+  }
+}
+.select_domain .select_category::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  right: 0;
+  width: 12px;
+  height: 12px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.select_domain .select_category:focus {
+  box-shadow: none;
+}
+
+.contactinput {
+  border-bottom: 1px solid #b0b0b0 !important;
+  border-radius: 0 !important;
+  padding: 8px 0px !important;
+  color: #3f8cff;
+  font-size: 20px;
+  font-weight: var(--fw-500);
+  line-height: 1;
+  padding-inline: 12px !important;
+  border-radius: 32px !important;
+}
+.contactinput:focus {
+  border-bottom: 1px solid #3f8cff !important;
+}
+@media screen and (max-width: 992px) {
+  .contactinput {
+    font-size: 14px;
+    font-weight: var(--fw-400);
+  }
+}/*# sourceMappingURL=referform.module.css.map */

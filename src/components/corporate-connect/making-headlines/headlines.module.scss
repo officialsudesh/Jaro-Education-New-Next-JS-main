@@ -1,0 +1,76 @@
+.making_headlines{
+    h5{
+        span{
+            color:  #0029A6;
+            font-style: italic;
+            font-family: var(--raleway-ff-italic);
+        }
+
+        @media only screen and (width <= 767px){
+           font-size: 24px;
+           line-height: 1.4;
+           text-align: center;
+           max-width: 250px;
+           margin: 0 auto;
+        }
+
+        &::before{
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #000;
+            width:20%;
+            height: 0.5px;
+
+            @media only screen and (width <= 767px){
+               width: 110%;
+             }
+        }
+    }
+
+    .edugraph_card{
+        padding: 20px;
+        border-radius: 19.36px;
+        border: 0.605px solid #AFC3FF;
+        background: #FFF;
+        box-shadow: 8px 8px 28px 0 rgb(0 41 166 / 10%);
+        height: 100%;
+        min-height: 200px;
+        justify-content: space-between;
+
+        @media only screen and (width <= 767px){
+           min-height: 160px;
+        }
+
+        p{
+            font-size: 18px;
+            color: #191919;
+            margin: 24px 0 36px;
+
+            @media only screen and (width <= 767px){
+                font-size: 14px;
+               margin: 16px 0;
+            }
+
+        }
+
+        span{
+            color: #707070;
+        }
+       
+    }
+
+    .making_arrows{
+        cursor: pointer;
+        
+        .swiper_prev_arrow{
+            img{
+               transform: rotate(180deg);
+               margin-right: 32px;
+            }
+        }
+    }
+
+}

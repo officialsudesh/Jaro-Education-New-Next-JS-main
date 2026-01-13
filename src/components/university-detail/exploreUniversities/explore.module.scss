@@ -1,0 +1,15 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-inline-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @include functions.respond(mobile) {
+        max-width: 312px;
+    }
+
+    a {
+        font-weight: var(--fw-600);
+    }
+}

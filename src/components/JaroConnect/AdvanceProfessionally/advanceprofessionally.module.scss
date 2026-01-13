@@ -1,0 +1,36 @@
+@use "../../../styles/customStyles/functions";
+
+.jaro-slider-cnt {
+    align-items: flex-end;
+
+    @include functions.respond(small) {
+        display: grid;
+        padding-inline: 3.5rem;
+        grid-template-columns: minmax(0, 510px) 1fr;
+    }
+
+    &__heading {
+        font-size: 32px;
+        line-height: 140%;
+        font-weight: var(--fw-600);
+
+        @include functions.respond(small) {
+            line-height: 100%;
+            font-size: 48px;
+        }
+    }
+
+    &__des {
+        @include functions.respond(mobile) {
+            font-size: 24px;
+        }
+    }
+}
+
+.jaro-scrollslider {
+    padding-block: 1.5rem;
+
+    @include functions.respond(small) {
+        padding-block: 5rem;
+    }
+}

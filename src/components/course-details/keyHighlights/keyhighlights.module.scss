@@ -1,0 +1,15 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-listfig {
+  height: 341px;
+  width: auto;
+  object-fit: contain;
+  margin: auto;
+  position: sticky;
+  top: 190px;
+
+  @include functions.respond(mobile) {
+    position: static;
+    top: unset;
+  }
+}

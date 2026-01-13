@@ -1,0 +1,58 @@
+.jar-block-list {
+  display: grid;
+  gap: 30px;
+}
+@media (max-width: 767px) {
+  .jar-block-list {
+    gap: 25px;
+    font-size: 14px !important;
+    line-height: 22px;
+    padding-left: 1rem;
+  }
+}
+.jar-block-list__item {
+  list-style-type: disc;
+  line-height: 25px;
+  color: var(--sixth_black);
+  position: relative;
+}
+@media (max-width: 767px) {
+  .jar-block-list__item {
+    font-size: 16px;
+    line-height: 25px;
+  }
+}
+.jar-block-list__item--tick {
+  list-style-type: none !important;
+  padding-left: 1.4rem;
+  color: #F6F6F6;
+  gap: 15px !important;
+}
+.jar-block-list__item--tick li {
+  list-style-type: disc;
+}
+@media (min-width: 768px) {
+  .jar-block-list__item--tick li {
+    margin-left: 1.4rem;
+  }
+}
+.jar-block-list--tick {
+  gap: 20px;
+}
+@media (max-width: 767px) {
+  .jar-block-list--tick {
+    padding-left: 0.2rem;
+  }
+}
+
+.tick-icon {
+  position: absolute;
+  left: 0;
+  top: -2px;
+}
+
+@media (max-width: 767px) {
+  .sub-list {
+    padding-left: 1.2rem;
+  }
+}/*# sourceMappingURL=list-items.module.css.map */

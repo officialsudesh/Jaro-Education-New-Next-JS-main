@@ -1,0 +1,163 @@
+.notable_alumnius {
+  @media only screen and (width <= 767px) {
+    margin-bottom: 0 !important;
+  }
+
+  .notable_container {
+    @media only screen and (width <= 767px) {
+      padding: 0;
+      margin-bottom: 0 !important;
+    }
+
+    h4 {
+      margin-bottom: 60px;
+      color: #0029a6;
+
+      @media only screen and (width <= 767px) {
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 32px;
+      }
+    }
+  }
+
+  .aluminus_card {
+    cursor: pointer;
+    height: 100%;
+
+    .card_body {
+      position: relative;
+      width: 100%;
+      background-color: #0029a6;
+      transform-style: preserve-3d;
+      transition: transform 1s ease;
+      border-radius: 50px;
+      padding: 4px;
+      height: 100%;
+
+      @media only screen and (width <= 767px) {
+        background: linear-gradient(0deg, #0029a6 0%, #001040 100%);
+
+        // border-radius: 40px;
+        padding-bottom: 15px;
+      }
+
+      .card_body_content {
+        padding: 20px 0 48px;
+        text-align: center;
+
+        @media only screen and (width <= 767px) {
+          padding: 24px 0 10px;
+        }
+
+        h6 {
+          color: #fff;
+          font-size: 20px;
+        }
+      }
+
+      .flip_front_card,
+      .flip_back_card {
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 50px;
+
+        @media only screen and (width <= 767px) {
+          height: auto;
+        }
+      }
+
+      .flip_front_card {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .flip_back_card {
+        position: absolute;
+        top: 0;
+        padding: 0 20px;
+        background-color: #0029a6;
+        color: #fff;
+        transform: rotateY(180deg);
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+
+        @media only screen and (width <= 767px) {
+          position: relative;
+          top: unset;
+          all: unset;
+          color: #fff;
+          padding-bottom: 25px;
+        }
+
+        p {
+          line-clamp: 15;
+          -webkit-line-clamp: 15;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          display: flex;
+
+          @media only screen and (width <= 767px) {
+            width: 100%;
+
+            // max-width: 230px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 14px;
+            line-height: 24px;
+            padding: 0 8px;
+          }
+        }
+      }
+    }
+
+    &:hover {
+      .card_body {
+        transform: rotateY(180deg);
+
+        @media only screen and (width <= 767px) {
+          transform: unset;
+        }
+      }
+    }
+  }
+
+  .making_arrows {
+    cursor: pointer;
+  }
+}
+
+.jar-cardflip-fig {
+  object-fit: cover;
+  height: 223px;
+
+  @media only screen and (width >= 768px) {
+    height: 283px;
+  }
+}
+
+.jar-cardflip-desig {
+  // @media only screen and (max-width: 768px) {
+  color: var(--white);
+  font-size: 16px;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+
+  // }
+}
+
+.jar-social-group {
+  @media only screen and (width <= 768px) {
+    img {
+      height: 50px;
+      width: 50px;
+    }
+  }
+}

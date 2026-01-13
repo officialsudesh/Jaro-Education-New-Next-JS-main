@@ -1,0 +1,30 @@
+@use "../../../styles/customStyles/functions";
+
+.breadscrumps-div {
+  max-width: 1163px;
+  margin: 0 auto;
+
+  @media only screen and (width <= 767px) {
+    padding: 0 16px;
+  }
+
+  .breadscrumps-home {
+    a {
+      color: #888;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 2;
+    }
+  }
+
+  .breadscrumps-blogs {
+    color: #171717;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 2;
+
+    &::before {
+      font-size: 12px;
+    }
+  }
+}

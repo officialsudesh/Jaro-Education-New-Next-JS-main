@@ -1,0 +1,58 @@
+.fess_structuree{
+    h2{
+        font-size: 36px;
+
+        @media screen and (width <= 768px) {font-size: 32px;}
+    }
+
+    margin-bottom: 52px;
+
+    .fess_structuree_box{
+        border-radius: 32px;
+        border: 1px solid #DEE5F6;
+        background: #FFF;
+        box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+        padding: 32px;
+
+        .emi{
+            padding: 32px;   
+            border-radius: 32px;
+            border: 1.259px solid #DEE5F6;
+            background: #FFF;
+            box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);  
+
+            h5{
+                font-weight: 700;color: #3D3D3D;
+
+                @media screen and (width <= 768px) {font-size: 24px;}
+            }
+            p{font-weight: 400;color: #6D6D6D;}                                                         
+        }
+
+        .fess_structuree_grids{
+            h6{
+                font-weight: 700;
+
+                @media screen and (width <= 768px) {font-size: 24px;}
+            }
+            p{font-weight: 500;color: #6D6D6D;}
+
+            .gap96{
+                gap: 96px;
+
+                @media screen and (width <= 768px) {gap: 12px;}
+            }
+        }
+
+        .blueee{
+            padding: 32px;
+            background-color: #E5F4FF;
+            border-radius: 16px;
+            width: fit-content;
+            h6{color: #0029A6;font-size: 24px;font-weight: 700;}
+            span{color: #0029A6;font-size: 16px;font-weight: 400;}
+        }
+    } 
+    
+    
+}

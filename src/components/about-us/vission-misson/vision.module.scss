@@ -1,0 +1,30 @@
+.visionMission{
+    border-radius: 32px;
+    border: 1px solid #DEE5F6;
+    background: #FFF;
+    box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+    padding: 32px 40px;
+    height: 100%;
+    
+    @media only screen and (width <=767px){
+        height: auto;
+        margin-bottom: 16px;
+    }
+    
+
+    h5{
+        color: #2A2A2A;
+        font-size: 36px;
+        font-weight: 500;
+        font-family: var(--raleway-ff);
+        text-align: center;
+        margin-bottom: 16px;
+    }
+
+    p{
+        color: #171717;
+        font-size: 20px;
+        line-height: 1.7;
+        font-weight: 400;
+    }
+}

@@ -1,0 +1,58 @@
+.skillBanner{
+    h1{
+        font-size: 64px;
+        font-weight: 600;
+        font-family: var(--raleway-ff);
+        line-height: 1.4;
+        color:  #0029A6;
+
+        span{
+            color:  #30B75C;
+        }
+
+        @media only screen and (width <=767px){
+            font-size: 32px;
+            text-align: center;
+        }
+    }
+
+    p{
+        color:  #3D3D3D;
+        font-size: 24px;
+        margin: 24px 0 12px;
+
+    }
+
+    ul{
+        margin-bottom: 32px;
+
+        li{
+            color:  #6D6D6D;
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 14px;
+
+            &::before{
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 24px;
+                height: 24px;
+                background-image: url('../../../../public//svgs/skill-verify.svg');
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+        }
+    }
+
+    .skillBannerIcon{
+        @media only screen and (width <=767px){
+            height: 210px;
+            border-radius: 32px;
+            object-fit: cover;
+
+        }
+
+    }
+}

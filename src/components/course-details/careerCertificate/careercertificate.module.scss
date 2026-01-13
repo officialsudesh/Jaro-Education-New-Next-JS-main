@@ -1,0 +1,29 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-certificate-cnt{
+    @include functions.respond(mobile) {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        a .labelUp {
+            font-size: 16px !important;
+            line-height: 32px;
+        }
+    }
+
+    h3 {
+        @include functions.respond(mobile) {
+            font-size: 32px;
+            line-height: 44px;
+        }
+    }
+}
+
+.jar-certificate-fig {
+    @include functions.respond(small) {
+        height: 406px;
+        object-fit: contain;
+    }
+}

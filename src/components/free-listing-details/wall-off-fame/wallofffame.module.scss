@@ -1,0 +1,74 @@
+.wall_off {
+  .wall_heading {
+    color: #2a2a2a;
+    font-size: 64px;
+    font-style: normal;
+    line-height: 150%;
+    margin-bottom: 108px;
+
+    @media screen and (width <= 768px) {
+      font-size: 32px;
+      margin-bottom: 60px;
+    }
+  }
+
+  .card_parent {
+    column-count: 3;
+    column-count: 3;
+    column-count: 3;
+
+    // display: flex;
+    gap: 48px 32px;
+
+    @media screen and (width <= 992px) {
+      column-count: 2;
+      column-count: 2;
+      column-count: 2;
+    }
+
+    @media screen and (width <= 520px) {
+      column-count: 1;
+      column-count: 1;
+      column-count: 1;
+    }
+
+    .card {
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 28.933px 61.56px 0 rgb(21 21 21 / 15%);
+      padding: 32px;
+      margin-bottom: 48px;
+
+      .logo_img {
+        position: absolute;
+        top: -25px;
+        width: 75px;
+        height: 75px;
+        border-radius: 50%;
+        overflow: hidden;
+      }
+
+      .card_body {
+        .cardText {
+          margin-block: 32px;
+          color: #000;
+          font-size: 20px;
+        }
+
+        .name {
+          color: #000;
+          font-size: 14px;
+        }
+
+        .consultant {
+          font-size: 12px;
+          margin-top: 4px;
+        }
+
+        .like_text {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}

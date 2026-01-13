@@ -1,0 +1,44 @@
+.keyFutures {
+  padding-top: 90px;
+
+  @media screen and (width <= 767px) {
+    padding-top: 60px;
+
+    .card_img {
+      margin-bottom: 24px;
+    }
+  }
+
+  // &__wrapper {
+  //   // display: grid;
+  //   // display: flex;
+  //   // grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  //   // grid-template-rows: repeat(2, 1fr);
+  //   // column-gap: 28px;
+  //   // row-gap: 68px;
+  //   // overflow-x: scroll;
+  //   @media screen and (max-width: 767px) {
+  //     column-gap: 2px;
+  //     row-gap: 18px;
+  //   }
+  // }
+  &__img {
+    width: 100%;
+    object-fit: cover;
+    height: 150px;
+
+    &.active {
+      height: 150px;
+      border-radius: 32px;
+      background: #e5f4ff;
+    }
+  }
+
+  &__lists {
+    padding-top: 68px;
+
+    @media screen and (width <= 767px) {
+      padding-top: 18px;
+    }
+  }
+}

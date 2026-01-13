@@ -1,0 +1,18 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-bg-rec {
+    padding: 2rem 0;
+
+    @include functions.respond(small) {
+        padding: 4rem 3rem;
+    }
+}
+
+.jar-codepolicy {
+    p {
+        @include functions.respond(mobile) {
+            font-size: 16px;
+            line-height: 25px;
+        }
+    }
+}

@@ -1,0 +1,67 @@
+.faculitycard {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0 auto;
+  border: 1px solid transparent;
+  padding: 1.5rem;
+  transition: box-shadow 0.3s ease, border 0.3s ease;
+  cursor: pointer;
+}
+@media (max-width: 767px) {
+  .faculitycard {
+    border: 1.26px solid #DEE5F6;
+  }
+  .faculitycard .faculitycard__svgpattern path {
+    stroke: #A9D8FF;
+    transition: stroke 0.3s ease;
+  }
+}
+@media (min-width: 768px) {
+  .faculitycard {
+    height: 100%;
+  }
+}
+.faculitycard:hover {
+  box-shadow: 0px 0px 60px 0px rgba(0, 41, 166, 0.1490196078);
+  border: 1.26px solid #DEE5F6;
+}
+.faculitycard:hover .faculitycard__svgpattern path {
+  stroke: #A9D8FF;
+  transition: stroke 0.3s ease;
+}
+.faculitycard__figwrap {
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+.faculitycard__figwrap img {
+  background: #E2EEFF;
+}
+.faculitycard__svgpattern {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.faculityinfo {
+  display: grid;
+  gap: 5px;
+}
+
+.faculityname {
+  color: #2F2C4A;
+}
+
+.faculityposition {
+  color: #001666;
+}
+
+.faculityprofile {
+  border-radius: 50%;
+}
+
+.faculitybio {
+  line-height: 24px;
+}/*# sourceMappingURL=FacultyCard.module.css.map */

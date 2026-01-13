@@ -1,0 +1,30 @@
+@use "../../../../styles/customStyles/functions";
+
+.jar-listcard {
+    background: var(--white);
+    border: 1.26px solid #DEE5F6;
+    padding: 1.6rem 1.5rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+    
+    @include functions.respond(small) {
+        padding: 1.8rem;
+    }
+
+    &__des {
+        line-height: 25px;
+        color: var(--sixth_black);
+    }
+
+    &__heading {
+        @include functions.respond(mobile) {
+            font-size: 20px;
+            line-height: 30px;
+        }
+    }
+}

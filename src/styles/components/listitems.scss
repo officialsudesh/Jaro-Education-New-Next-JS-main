@@ -1,0 +1,31 @@
+@use "../../styles/customStyles/functions";
+
+.jar-jobsinfo {
+    .jar-customlist {
+        gap: 15px;
+
+        @include functions.respond(mobile) {
+            padding-left: 0;
+        }
+
+        @include functions.respond(small) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        li {
+            list-style-type: none !important;
+            position: relative;
+            padding-left: 1.8rem;
+            color: #171717;
+
+            &::before {
+                content: "";
+                position: absolute;
+                left: 0;
+                background: url("../../../public/svgs/tickmark-blue.svg") no-repeat;
+                height: 20px;
+                width: 20px;
+            }
+        }
+    }
+}

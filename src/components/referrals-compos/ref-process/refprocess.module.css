@@ -1,0 +1,73 @@
+.refSec h4 {
+  color: #2a2a2a;
+  font-family: var(--raleway-ff);
+  font-size: 64px;
+  font-weight: var(--fw-600);
+  line-height: 140%;
+}
+@media screen and (max-width: 768px) {
+  .refSec h4 {
+    font-size: 32px;
+  }
+}
+.refSec ul li:last-child .refcard::before {
+  width: 0%;
+}
+@media screen and (max-width: 768px) {
+  .refSec ul li:last-child .refcard::before {
+    border-left: 0px;
+  }
+}
+.refSec ul li .refcard {
+  position: relative;
+  padding-top: 48px;
+}
+@media screen and (max-width: 768px) {
+  .refSec ul li .refcard {
+    padding-left: 48px;
+    padding-top: 0;
+  }
+}
+.refSec ul li .refcard::before {
+  content: "";
+  position: absolute;
+  border-top: 2px dashed var(--yellow);
+  width: 170%;
+  top: 0px;
+}
+@media screen and (max-width: 768px) {
+  .refSec ul li .refcard::before {
+    border-top: none;
+    width: 0%;
+    border-left: 2px dashed var(--yellow);
+    height: 100%;
+    left: 13px;
+    top: 15px;
+  }
+}
+.refSec ul li .refcard::after {
+  content: "";
+  position: absolute;
+  background: url(../../../../public/svgs/circle-inside-cirlce-yellow.svg) no-repeat center;
+  height: 28px;
+  width: 28px;
+  top: -13px;
+}
+@media screen and (max-width: 768px) {
+  .refSec ul li .refcard::after {
+    left: 0;
+    top: -4px;
+  }
+}
+.refSec ul li .refcard h6 {
+  color: var(--blue);
+}
+@media screen and (max-width: 768px) {
+  .refSec ul li .refcard h6 {
+    font-size: 24px;
+  }
+}
+.refSec ul li .refcard p {
+  color: #6d6d6d;
+  margin-top: 8px;
+}/*# sourceMappingURL=refprocess.module.css.map */

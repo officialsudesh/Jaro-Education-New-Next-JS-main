@@ -1,0 +1,58 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-counter-wraper {
+    display: grid;
+    gap: 40px;
+
+    @include functions.respond(small) {
+        grid-template-columns: minmax(0, 540px) 1fr; 
+        gap: 80px;
+    }
+}
+
+.jar-counter-grid2 {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr); 
+   gap: 15px;
+   row-gap: 20px;
+   
+   @include functions.respond(small) {
+       gap: 20px;
+       row-gap: 30px;
+   }
+
+   &__item {
+    @include functions.respond(mobile) {
+        text-align: center;
+    }
+
+        h3{
+            font-size: 32px;
+            line-height: 38px;
+            color: #0029A6;
+
+            @include functions.respond(small) {
+                font-size: 60px;
+                line-height: 89px;
+                color: #0029A6;
+            }
+        }
+
+        p {
+            color: #666;
+
+            @include functions.respond(mobile) {
+                font-size: 12px;
+                line-height: 16px;
+            }
+        }
+   }
+}
+
+.jar-section-subheading {
+    font-weight: var(--fw-700);
+
+    @include functions.respond(mobile) {
+        font-size: 24px;
+    }
+}

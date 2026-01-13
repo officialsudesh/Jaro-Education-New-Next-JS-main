@@ -1,0 +1,90 @@
+@use "../../styles/customStyles/functions";
+
+.stickyNav {
+  position: sticky;
+  width: 100%;
+  background: white;
+  z-index: 1000;
+  padding: 10px 0;
+  box-shadow: none;
+  transition: all 0.3s ease;
+  top: 75px;
+
+  // box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  @include functions.respond(small) {
+    top: 90px;
+  }
+
+  &.sticky{
+    top: 90px;
+    position: fixed;
+    transition: all 1s ease;
+    background-color: rgb(255 255 255 / 10%);
+    backdrop-filter: blur(22px);
+    backdrop-filter: blur(22px);
+    box-shadow: 0 4px 30px rgb(0 0 0 / 10%);
+
+    @media only screen and (width <=767px){
+      top: 75px;
+       
+    }
+  }
+
+  ul {
+    display: flex;
+    white-space: nowrap;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    text-align: center;
+    scrollbar-width: none;
+
+    @include functions.respond(small) {
+      padding: 0 60px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }
+
+  li {
+    padding: 15px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    color: #0000008C;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+
+    @include functions.respond(small) {
+      font-size: 16px;
+      line-height: 16px;
+    }
+
+    &:hover {
+      color: var(--blue-lght);
+    }
+  }
+
+  .active {
+    border-bottom: 2px solid var(--blue-lght);
+    color: var(--blue-lght);
+  }
+}
+
+/* Make the navigation sticky only after banner */
+// .sticky {
+//   position: fixed;
+//   top: 0;
+//   left: 0;
+//   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+// }
+
+
+.jar-mob-innerspace {
+  @include functions.respond(mobile) {
+   padding-inline: .8rem;
+  }
+}

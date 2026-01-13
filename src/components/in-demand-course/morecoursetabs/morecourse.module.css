@@ -1,0 +1,23 @@
+.morecousetabs h2 {
+  font-size: 36px;
+  color: #2A2A2A;
+}
+@media screen and (max-width: 768px) {
+  .morecousetabs h2 {
+    font-size: 24px;
+  }
+}
+.morecousetabs .viewmore {
+  font-size: 24px;
+  color: #2A2A2A;
+  font-weight: 700;
+}
+.morecousetabs .border-0 {
+  background-color: forestgreen;
+}
+.morecousetabs .nav .nav-item :global(.nav-link.active) {
+  color: red !important;
+  font-weight: 700;
+  border-bottom: 2px solid red;
+  background-color: #f8f8f8;
+}/*# sourceMappingURL=morecourse.module.css.map */

@@ -1,0 +1,234 @@
+@use "../../styles/customStyles/functions";
+
+/* Typography */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+*::after,
+*::before {
+  box-sizing: border-box;
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+fieldset,
+img {
+  border: 0;
+}
+
+address,
+caption,
+cite,
+code,
+dfn,
+em,
+th,
+var {
+  font-style: normal;
+  font-weight: normal;
+}
+
+caption,
+th {
+  text-align: left;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol {
+  margin: 0;
+  list-style: none;
+}
+
+q::before,
+q::after {
+  content: "";
+}
+
+abbr,
+acronym {
+  border: 0;
+}
+
+header,
+nav,
+section,
+article,
+aside,
+footer,
+hgroup,
+figure {
+  display: block;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  appearance: textfield;
+  appearance: none;
+  appearance: none;
+}
+
+button:focus,
+input:focus,
+.form-control:focus,
+.btn:focus,
+.btn-close:focus,
+.page-link:focus {
+  outline: none;
+  box-shadow: none;
+  outline-color: transparent;
+  outline-width: 0;
+  border-color: unset;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+figure {
+  margin-bottom: 0;
+}
+
+html,
+body {
+  max-width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.modal-content {
+  border: 0;
+}
+
+ul,
+li {
+  list-style: none;
+  padding: 0;
+}
+
+.custom-control-input:focus ~ .custom-control-label::before,
+.form-check-input:focus {
+  box-shadow: none;
+}
+
+a,
+a:hover {
+  text-decoration: none;
+  outline: 0;
+  outline-color: transparent;
+  outline-width: 0;
+  appearance: none;
+  appearance: none;
+  appearance: none;
+}
+
+button {
+  appearance: none;
+  appearance: none;
+  appearance: none;
+}
+
+body,
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizelegibility;
+}
+
+body {
+  background: #fff !important;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  user-select: none;
+  user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+
+  p {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+}
+
+figure {
+  margin: 0;
+}
+
+// .wrapper {
+//   section {
+//     &:not(#about) {
+//       overflow-x: hidden;
+//       scrollbar-width: none; // Firefox
+//       -ms-overflow-style: none; // IE 10+
+
+//       &::-webkit-scrollbar {
+//         display: none; // Chrome, Safari
+//       }
+//     }
+//   }
+// }
+
+video {
+  object-fit: cover;
+  object-position: center;
+}
+
+// Modal Popup
+
+.jar-modal-lg {
+  z-index: 999999999;
+
+  .modal-dialog {
+    max-width: 600px !important;
+  }
+
+  .modal-content {
+    height: calc(100vh - 50px);
+    overflow-y: auto;
+  }
+}
+
+.modal-backdrop {
+  z-index: 999999999;
+}
+
+.career-form .form-Group {
+  @include functions.respond(mobile) {
+    margin-bottom: 20px !important;
+  }
+}

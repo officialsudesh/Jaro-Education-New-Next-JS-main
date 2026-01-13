@@ -1,0 +1,15 @@
+.jar-bg-rec {
+  padding: 2rem 0rem;
+}
+@media (min-width: 768px) {
+  .jar-bg-rec {
+    padding: 4rem 3rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .jar-codepolicy p {
+    font-size: 16px;
+    line-height: 25px;
+  }
+}/*# sourceMappingURL=finacialinformation.module.css.map */

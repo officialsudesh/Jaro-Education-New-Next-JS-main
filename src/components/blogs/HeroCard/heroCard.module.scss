@@ -1,0 +1,268 @@
+@use "../../../styles/customStyles/functions";
+
+.card_section {
+  position: relative;
+  margin-top: 50px;
+
+  @media only screen and (width <= 767px) {
+    margin: 30px 0 0;
+  }
+
+  // Breadcrumb styles
+  .breadcrumb-nav {
+    font-size: 14px;
+    color: #666;
+    
+    .breadcrumb-link {
+      color: #3f8cff;
+      text-decoration: none;
+      
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+    
+    .breadcrumb-separator {
+      margin: 0 8px;
+      color: #999;
+    }
+    
+    .breadcrumb-current {
+      color: #333;
+      font-weight: 500;
+    }
+  }
+
+  .card_styles {
+    text-align: center;
+    position: relative;
+    border-radius: 32px;
+    border: 1px solid #dee5f6;
+    background: #fff;
+    box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+    max-width: 1114px;
+    margin: 0 auto;
+    padding: 32px;
+
+    // margin-bottom: 226px;
+     h1 {
+        color: #000;
+        font-size: 36px;
+        font-family: var(--raleway-ff);
+        font-weight: 500;
+        line-height: 140%;
+        text-transform: capitalize;
+
+        @media only screen and (width <= 767px) {
+          font-size: 24px;
+        }
+      }   
+
+    @media only screen and (width <= 767px) {
+      padding: 16px;
+      margin-bottom: 28px;
+    }
+
+    .img_styles {
+      max-width: 1080px;
+      height: 100%;
+      border-radius: 32px;
+
+      @media only screen and (width <= 767px) {
+        object-fit: cover;
+        height: 100%;
+        border-radius: 20px;
+      }
+    }
+
+    .card_position_content {
+      position: absolute;
+      bottom: 72px;
+      left: 48px;
+      text-align: start;
+
+      @media only screen and (width <= 767px) {
+        left: 24px;
+        max-width: 230px;
+      }
+
+      p {
+        color: #f6f6f6;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 140%;
+
+        @media only screen and (width <= 767px) {
+          font-size: 16px;
+          font-weight: 500;
+          line-height: 150%;
+        }
+      }
+
+      h1 {
+        color: #ffcf24;
+        font-size: 64px;
+        font-weight: 600;
+        line-height: 140%;
+
+        @media only screen and (width <= 767px) {
+          font-size: 24px;
+        }
+      }
+    }
+
+    .jarologo_div {
+      position: absolute;
+      padding: 8px 32px;
+      border-radius: 32px;
+      background: #fff;
+      top: 48px;
+      left: 48px;
+
+      @media only screen and (width <= 767px) {
+        top: 8px;
+        left: -50%;
+        right: 50%;
+        transform: translate(50%, 50%) !important;
+      }
+    }
+
+    .card_below_content {
+      text-align: start;
+
+      h2 {
+        color: #000;
+        font-size: 36px;
+        font-family: var(--raleway-ff);
+        font-weight: 500;
+        line-height: 140%;
+        text-transform: capitalize;
+
+        @media only screen and (width <= 767px) {
+          font-size: 24px;
+          font-weight: 600;
+        }
+      }
+
+      p {
+        color: #5d5d5d;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 170%;
+        letter-spacing: -0.4px;
+      }
+
+      .tag_date {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 24px;
+
+        @media only screen and (width <= 767px) {
+          display: block;
+        }
+
+        .tags_p {
+          padding: 4px 12px;
+          border-radius: 99px;
+          border: 1px solid #3f8cff;
+          background: #e5f4ff;
+          display: inline-block;
+
+          @media only screen and (width <= 767px) {
+            margin-bottom: 8px;
+          }
+
+          p {
+            color: #3f8cff;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 200%;
+          }
+        }
+
+        .date {
+          color: #777;
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 160%;
+
+          @media only screen and (width <= 767px) {
+            font-size: 14px;
+            margin-bottom: 16px;
+          }
+        }
+      }
+
+      .read_blog {
+        padding: 12px 24px;
+        color: #092a15;
+        font-size: 14px;
+        font-weight: 400;
+        border-radius: 24px;
+        border: 1px solid #171717;
+        background: #fff;
+        display: inline-block;
+      }
+
+      p{
+        img {
+          width: 100%;
+          padding: 30px 90px 0;
+
+          @media only screen and (width <=767px){
+            padding: 30px 0 0;
+          }
+
+        }
+      }
+    }
+  }
+
+  .blue_bg_card {
+    border-radius: 32px;
+    background: #e5f4ff;
+    height: 677px;
+    align-items: end;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 1376px;
+    margin: 0 auto;
+    padding-bottom: 48px;
+    margin-top: -450px;
+
+    // position: absolute;
+
+    // bottom: 12%;
+    z-index: -1;
+
+    // left: 50%;
+    // transform: translate(-50%, 50%);
+    margin-bottom: 64px;
+
+    @media only screen and (width <= 767px) {
+      margin-top: -400px;
+      margin-bottom: 0;
+    }
+
+    .row_1144 {
+      max-width: 1144px;
+      margin: 0 auto;
+      width: 100%;
+
+      p {
+        color: #000;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 170%;
+        letter-spacing: -0.4px;
+        margin-bottom: 16px;
+
+        @media only screen and (width <= 767px) {
+          padding: 0 28px;
+        }
+      }
+    }
+  }
+}

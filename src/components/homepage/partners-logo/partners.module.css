@@ -1,0 +1,8 @@
+.parnters {
+  border-radius: 32px;
+}
+@media screen and (max-width: 768px) {
+  .parnters {
+    border-radius: 0px;
+  }
+}/*# sourceMappingURL=partners.module.css.map */

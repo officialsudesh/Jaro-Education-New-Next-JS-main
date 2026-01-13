@@ -1,0 +1,31 @@
+.jar-accordian {
+  border-radius: 0;
+}
+.jar-accordian__item {
+  border-left: 0;
+  border-right: 0;
+}
+.jar-accordian__heading {
+  font-size: 20px !important;
+  line-height: 28px !important;
+  color: var(--black);
+  font-weight: var(--fw-500) !important;
+}
+@media (min-width: 768px) {
+  .jar-accordian__heading {
+    font-size: 22px !important;
+    line-height: 28px !important;
+  }
+}
+.jar-accordian__body {
+  color: var(--gray);
+  padding-top: 0;
+  padding-left: 0.5rem;
+  padding-bottom: 1.5rem;
+}
+.jar-accordian__body {
+  color: var(--gray);
+  padding-top: 0;
+  padding-left: 0.5rem;
+  padding-bottom: 1.5rem;
+}/*# sourceMappingURL=accordian.module.css.map */

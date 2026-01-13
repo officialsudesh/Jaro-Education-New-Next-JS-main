@@ -1,0 +1,59 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-step-grid {
+    display: grid;
+    gap: 30px;
+
+    @include functions.respond(small) {
+        gap: 120px;
+        grid-template-columns: minmax(0, 350px) 1fr;
+    }
+
+    &__number {
+        font-size: 64px;
+        line-height: 64px;
+        font-weight: var(--fw-600);
+        margin-top: -5px;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap:15px;
+
+        @include functions.respond(small) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    &__list-item {
+        background: #001666;
+        color: var(--white);
+        border-radius: var(--border-radius-16);
+        padding: 1.5rem 1.1rem;
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+
+        // transition: color 0.3s ease-in-out;
+        transition: box-shadow 0.3s ease-out, transform 0.3s ease-out;
+
+        @include functions.respond(small) {
+            padding: 1.5rem;
+            padding-right: 3rem;
+        }
+
+        &:hover {
+            color: var(--yellow);
+        }
+    }
+
+    &__des {
+        line-height: 170%;
+        letter-spacing: -0.2px;
+
+        @include functions.respond(mobile) {
+            font-size: 16px !important;
+        }
+    }
+}

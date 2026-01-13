@@ -1,0 +1,91 @@
+@use "../../../styles/customStyles/functions";
+
+.card-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+  
+.card {
+  position: relative;
+  height: 343px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 10%);
+  transition: width 0.4s ease-in-out;
+  min-width: 0;
+  width: 100%;
+  
+  @include functions.respond(small) {
+    width: 216px;
+    height: 520px;
+  }
+
+  word-wrap: break-word;
+
+  &-title {
+    @include functions.respond(mobile) {
+      font-size: 24px;
+    }
+  }
+
+  &-image {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  &-body {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgb(0 0 0 / 0%) 50%, #000 100%);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding-bottom: 20px;
+    gap: 10px;
+  }
+}
+
+  .card-body .card-description {
+    transition: opacity 0.4s ease-in-out, max-height 0.4s ease-in-out;
+
+    @include functions.respond(small) {
+      transform: translateY(20px);
+      opacity: 0;
+      max-height: 20px;
+    }
+  }
+  
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: width 0.4s ease-in-out;
+  }
+  
+  .card:hover, 
+  .card.expanded {
+    width: 448px;
+
+    .card-description {
+      @include functions.respond(small) {
+          opacity: 1;
+          max-height: 80px;
+          transform: translateY(0);
+        }
+    }
+  }
+  
+  .card:hover img, 
+  .card.expanded img
+  {
+    width: 448px;
+  }
+  

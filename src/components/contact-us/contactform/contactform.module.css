@@ -1,0 +1,83 @@
+.contactform .fs48 {
+  font-size: 48px;
+  line-height: normal;
+}
+@media screen and (max-width: 768px) {
+  .contactform .fs48 {
+    font-size: 32px;
+  }
+}
+.contactform .formexpand {
+  max-height: 1000px;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+}
+.contactform .collapsed {
+  max-height: 0px;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+}
+.contactform label {
+  color: #171717;
+  font-size: 20px;
+  font-family: var(--poppins-medium);
+  margin-bottom: 0px;
+  flex: none;
+}
+@media screen and (max-width: 992px) {
+  .contactform label {
+    margin-bottom: 8px;
+  }
+}
+.contactform .contactinput,
+.contactform .contactarea {
+  border-bottom: 1px solid #b0b0b0 !important;
+  border-radius: 0 !important;
+  padding: 8px 0px !important;
+  color: #3f8cff;
+  font-size: 20px;
+  font-weight: var(--fw-500);
+  line-height: 1;
+}
+.contactform .contactinput:focus,
+.contactform .contactarea:focus {
+  border-bottom: 1px solid #3f8cff !important;
+}
+@media screen and (max-width: 992px) {
+  .contactform .contactinput,
+  .contactform .contactarea {
+    font-size: 14px;
+    font-weight: var(--fw-400);
+  }
+}
+.contactform .contactarea {
+  border-radius: 16px !important;
+  padding: 12px !important;
+  border: 1px solid #b0b0b0 !important;
+}
+.contactform .contactarea:focus {
+  border: 1px solid #3f8cff !important;
+}
+.contactform .num {
+  color: #3f8cff;
+  font-size: 20px;
+  font-weight: var(--fw-500);
+  padding: 8px;
+  border-bottom: 1px solid #3f8cff;
+}
+@media screen and (max-width: 768px) {
+  .contactform .num {
+    font-size: 14px;
+  }
+}
+.contactform .err {
+  color: rgb(199, 8, 8);
+  font-size: 12px;
+}
+.contactform .rotate {
+  transition: all 0.3s ease-in-out;
+}
+.contactform .rotateicon {
+  rotate: 180deg;
+  transition: all 0.3s ease-in-out;
+}/*# sourceMappingURL=contactform.module.css.map */

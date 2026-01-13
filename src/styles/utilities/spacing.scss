@@ -1,0 +1,17 @@
+@use "../../styles/customStyles/functions";
+
+.jar-spacing-80 {
+    padding-block: 50px;
+
+    @include functions.respond(small) {
+        padding-block: 100px;
+    }
+}
+
+.jar-spacing-60 {
+    padding-block: 40px;
+
+    @include functions.respond(small) {
+        padding-block: 80px;
+    }
+}

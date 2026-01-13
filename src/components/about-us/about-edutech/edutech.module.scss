@@ -1,0 +1,58 @@
+.edutechCards{
+    border-radius: 32px;
+    border: 1px solid #DEE5F6;
+    background: #FFF;
+    box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+    padding: 32px 64px;
+
+    @media only screen and (width <=767px){
+        padding: 32px;
+    }
+
+    .edutechContent{
+         @media only screen and (width <=767px){
+            margin-bottom: 68px;
+
+            &:last-child{
+                margin-bottom: 0;
+
+                 &:last-child::after{
+                    content: none;
+                 }
+
+            }
+
+            &::after{
+                content: '';
+                position: absolute;
+                bottom: -35px;
+                left: 50%;
+                right: 0;
+                background-color: #E5F4FF;
+                width: 75%;
+                height: 2px;
+                transform: translate(-50% , -50%);
+            }
+        }
+
+        h6{
+            color:  #001666;
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 16px;
+
+             @media only screen and (width <=767px){
+                font-size: 20px;
+                margin-bottom: 12px;
+             }
+        }
+
+        p{
+            color:  #0029A6;
+
+             @media only screen and (width <=767px){
+                font-size: 14px;
+             }
+        }
+    }
+}

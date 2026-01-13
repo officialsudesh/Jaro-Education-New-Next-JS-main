@@ -1,0 +1,25 @@
+.jar-listcard {
+  background: var(--white);
+  border: 1.26px solid #DEE5F6;
+  padding: 1.6rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+}
+@media (min-width: 768px) {
+  .jar-listcard {
+    padding: 1.8rem 1.8rem;
+  }
+}
+.jar-listcard__des {
+  line-height: 25px;
+  color: var(--sixth_black);
+}
+@media (max-width: 767px) {
+  .jar-listcard__heading {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}/*# sourceMappingURL=cards.module.css.map */

@@ -1,0 +1,235 @@
+// @import "../../../styles/customStyles/functions.scss";
+
+// .jar-bannerwrap {
+//   position: relative;
+//   overflow: hidden;
+// }
+
+// @include respond(large) {
+//   .horizontalScrollContainer {
+//     // overflow: hidden;
+//     height: 100vh;
+//     display: flex;
+//     align-items: center;
+//     position: fixed;
+//     min-height: 100vh;
+//     // box-sizing: border-box;
+//     top: 0;
+//     padding: 86px 0px 0px;
+//     bottom: 0;
+//     background: var(--white);
+//     z-index: 2;
+//     &.scrollEnd {
+//       height: auto;
+//       padding: 0px 0px 0px;
+//       position: relative;
+//     }
+//   }
+
+//   .horizontalScrollWrapper {
+//     display: flex;
+//     height: 100vh;
+//     width: 200vw;
+//     max-width: 200vw;
+//     position: relative;
+//   }
+
+//   // .sectionone {
+//   //   width: 200vw;
+//   //   max-width: 200vw;
+//   //   height: 100vh;
+//   //   display: flex;
+//   //   align-items: center;
+//   //   justify-content: center;
+//   //   font-size: 2rem;
+//   //   color: #fff;
+//   //   position: relative;
+//   //   transform: translateX(0%);
+//   //   // &:nth-child(2) {
+//   //   //   display: flex;
+//   //   //   align-items: center;
+//   //   // }
+//   // }
+//   // .sectiontwo {
+//   //   width: 100vw;
+//   //   max-width: 100vw;
+//   //   height: 100vh;
+//   //   display: flex;
+//   //   align-items: center;
+//   //   justify-content: center;
+//   //   font-size: 2rem;
+//   //   color: #fff;
+//   //   position: relative;
+//   // }
+
+//   // Expanding Box (Starts small, expands gradually)
+//   .expandingBox {
+//     width: 100%;
+//     max-width: fit-content;
+//     // scale: 0.6;
+//     height: 50%;
+//     background-color: white;
+//     border-radius: 10px;
+//     // position: absolute;
+//     // left: -25%; // Start near left side
+//     // top: 0%;
+
+//     // bottom: 7%;
+//     // top: 50%;
+//     // transform: translateY(-50%);
+//     img {
+//       height: 100%;
+//       object-fit: cover;
+//       border-radius: 32px;
+//     }
+//   }
+//   .jar-hero {
+//     &-figcontainer {
+//       img {
+//         border-radius: 1rem;
+//       }
+//     }
+//     &__left-fig {
+//       position: absolute;
+//       top: 160px;
+//       right: 230px;
+//       img {
+//         height: 110px;
+//         width: 110px;
+//         border-radius: 18px;
+//         object-fit: cover;
+//         object-position: center;
+//       }
+//     }
+//     &__right-fig {
+//       position: absolute;
+//       left: 80px;
+//       top: 35%;
+//       transform: translateY(-50%);
+//     }
+//   }
+
+//   .jar-hero__left-fig,
+//   .jar-hero__right-fig {
+//     opacity: 0; // Hidden before animation
+//   }
+
+//   .jar-animatescroll-content > * {
+//     opacity: 0;
+//     transform: translateY(80px);
+//   }
+// }
+
+// @media screen and (max-width: 1200px) {
+//   .expandingBox {
+//     position: relative;
+//   }
+// }
+
+// // Play button
+
+// .playButton {
+//   position: absolute;
+//   width: 80px;
+//   height: 80px;
+//   border-radius: 50%;
+//   background: #0029a6;
+//   color: white;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   font-size: 2rem;
+//   pointer-events: none; // Ensures it doesn't block mouse events
+//   transform: translate(-50%, -50%);
+//   opacity: 1;
+//   transition: transform 0.1s ease-in-out;
+
+//   @include respond(small) {
+//     width: 100px;
+//     height: 100px;
+//   }
+
+//   &__icon {
+//     position: relative;
+//     left: 2px;
+//     top: 2px;
+//   }
+// }
+
+// .jar-animatescroll {
+//   &-content {
+//     display: flex;
+//     justify-content: center;
+//     flex-direction: column;
+//     align-items: center;
+//     @include respond(mobile) {
+//       text-align: center;
+//     }
+//     @include respond(small) {
+//       max-width: 600px;
+//     }
+//   }
+//   &-heading {
+//     color: var(--secondary_black);
+//     font-weight: var(--fw-600);
+//     font-size: 32px;
+//     line-height: 42px;
+//     @include respond(small) {
+//       font-size: 70px;
+//       line-height: 90px;
+//     }
+//   }
+// }
+
+// .bottom-images {
+//   display: none;
+// }
+// @media screen and (min-width: 1024px) {
+//   .videoPlayer {
+//     border-radius: 32px;
+//     overflow: hidden;
+//   }
+//   .bottom-images {
+//     bottom: 0;
+//     left: 80px;
+//     position: absolute;
+//     display: block;
+//     ul {
+//       display: flex;
+//       gap: 20px;
+//       li {
+//         flex: none;
+//         border-radius: 16px;
+//         overflow: hidden;
+
+//         img {
+//           object-fit: cover;
+//           height: 190px;
+//         }
+//         &:first-child {
+//           transform: translateY(-35px);
+//         }
+//         &:last-child {
+//           transform: translateY(25px);
+//         }
+//       }
+//     }
+//   }
+// }
+
+// .careersBanner {
+//   height: 100vh;
+//   position: relative;
+//   display: flex;
+//   overflow: hidden;
+//   .leftcontainer {
+//     flex: none;
+//     width: 100vw;
+//     align-content: center;
+//   }
+//   .rightcontainer {
+//     flex: none;
+//     width: 100vw;
+//     align-content: center;
+//   }
+// }

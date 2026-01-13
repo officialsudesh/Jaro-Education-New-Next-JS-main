@@ -1,0 +1,183 @@
+.card_section {
+  position: relative;
+}
+.card_section .card_styles {
+  text-align: center;
+  position: relative;
+  border-radius: 32px;
+  border: 1px solid #dee5f6;
+  background: #fff;
+  box-shadow: 0px 0px 60px 0px rgba(0, 41, 166, 0.15);
+  max-width: 1114px;
+  margin: 0 auto;
+  padding: 32px;
+}
+.card_section .card_styles .img_styles {
+  max-width: 1080px;
+  height: 100%;
+}
+.card_section .card_styles .card_position_content {
+  position: absolute;
+  bottom: 72px;
+  left: 48px;
+  text-align: start;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .card_position_content {
+    left: 24px;
+    max-width: 230px;
+  }
+}
+.card_section .card_styles .card_position_content p {
+  color: #f6f6f6;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 140%;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .card_position_content p {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+  }
+}
+.card_section .card_styles .card_position_content h1 {
+  color: #ffcf24;
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 140%;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .card_position_content h1 {
+    font-size: 24px;
+  }
+}
+.card_section .card_styles .jarologo_div {
+  position: absolute;
+  padding: 8px 32px;
+  border-radius: 32px;
+  background: #fff;
+  top: 48px;
+  left: 48px;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .jarologo_div {
+    top: 26px;
+    left: -50%;
+    right: 50%;
+    transform: translate(50%, 50%);
+  }
+}
+.card_section .card_styles .card_below_content {
+  text-align: start;
+}
+.card_section .card_styles .card_below_content h2 {
+  color: #000;
+  font-size: 36px;
+  font-family: var(--raleway-ff);
+  font-weight: 500;
+  line-height: 140%;
+  text-transform: capitalize;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .card_below_content h2 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+}
+.card_section .card_styles .card_below_content p {
+  color: #5d5d5d;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 170%;
+  letter-spacing: -0.4px;
+}
+.card_section .card_styles .card_below_content .tag_date {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .card_below_content .tag_date {
+    display: block;
+  }
+}
+.card_section .card_styles .card_below_content .tag_date .tags_p {
+  padding: 4px 12px;
+  border-radius: 99px;
+  border: 1px solid #3f8cff;
+  background: #e5f4ff;
+  display: inline-block;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .card_below_content .tag_date .tags_p {
+    margin-bottom: 8px;
+  }
+}
+.card_section .card_styles .card_below_content .tag_date .tags_p p {
+  color: #3f8cff;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 200%;
+}
+.card_section .card_styles .card_below_content .tag_date .date {
+  color: #777;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 160%;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .card_styles .card_below_content .tag_date .date {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+}
+.card_section .card_styles .card_below_content .read_blog {
+  padding: 12px 24px;
+  color: #092a15;
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: 24px;
+  border: 1px solid #171717;
+  background: #fff;
+  display: inline-block;
+}
+.card_section .blue_bg_card {
+  border-radius: 32px;
+  background: #e5f4ff;
+  height: 677px;
+  align-items: end;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  max-width: 1376px;
+  margin: 0 auto;
+  padding-bottom: 48px;
+  margin-top: -450px;
+  z-index: -1;
+  z-index: -1;
+  margin-bottom: 64px;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .blue_bg_card {
+    margin-top: -400px;
+  }
+}
+.card_section .blue_bg_card .row_1144 {
+  max-width: 1144px;
+  margin: 0 auto;
+  width: 100%;
+}
+.card_section .blue_bg_card .row_1144 p {
+  color: #000;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 170%;
+  letter-spacing: -0.4px;
+}
+@media only screen and (max-width: 767px) {
+  .card_section .blue_bg_card .row_1144 p {
+    padding: 0px 28px;
+  }
+}/*# sourceMappingURL=heroCard.module.css.map */

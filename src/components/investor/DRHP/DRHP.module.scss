@@ -1,0 +1,58 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-media-grid {
+    display: grid;
+    background: var(--Torea-Bay-50);
+    position: relative;
+    overflow: hidden;
+    padding: 1.8rem 1.22rem;
+
+    @include functions.respond(mobile) {
+        img {
+            border-radius: var(--border-radius-24);
+        }
+    }
+
+    @include functions.respond(small) {
+        padding: 0;
+        grid-template-columns: 1fr minmax(0, 744px);
+    }
+}
+
+.jar-media-leftcnt {
+    display: grid;
+    gap: 10px;
+
+    @include functions.respond(small) {
+        gap: 20px;
+        padding-inline: 6rem;
+    }
+
+    .btnBlueOrg {
+        margin-right: inherit !important;
+    }
+
+    a {
+        @include functions.respond(mobile) {
+            width: 100%;
+        }
+    }
+
+    p {
+        @include functions.respond(mobile) {
+            font-size: 16px !important;
+            line-height: 25px;
+        }
+    }
+}
+
+.jar-media-fig {
+    img {
+        height: 332px;
+        object-fit: cover;
+
+        @include functions.respond(small) {
+            height: 650px !important;
+        }
+    }
+}

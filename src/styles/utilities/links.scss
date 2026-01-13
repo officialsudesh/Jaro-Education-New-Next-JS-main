@@ -1,0 +1,15 @@
+.jar-link {
+    text-decoration: underline;
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: var(--fw-900);
+    display: inline-block;
+
+    &--white {
+        color: var(--white);
+    }
+
+    &--graydark {
+        color: var(--gray-dark);
+    }
+}

@@ -1,0 +1,21 @@
+.corporatePartnersLogos{
+    h4{
+        color: #2A2A2A;
+        font-size: 36px;
+        font-weight: 500;
+        line-height: 140%;
+        text-transform: capitalize;
+        font-family: var(--raleway-ff);
+        margin-bottom: 40px;
+
+        @media only screen and (width <=767px){
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+        
+        span{
+           color:  #0029A6;
+
+        }
+    }
+}

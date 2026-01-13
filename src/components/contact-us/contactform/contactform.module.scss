@@ -1,0 +1,107 @@
+.contactform {
+  // overflow-x: hidden;
+  .fs48 {
+    font-size: 48px;
+    line-height: normal;
+
+    @media screen and (width <= 768px) {
+      font-size: 32px;
+    }
+  }
+
+  .formexpand { 
+    max-height: 1000px;
+    overflow-y: hidden;
+    transition: all 0.5s ease-in-out;
+
+    // padding-inline: 20px;
+  }
+
+  .collapsed {
+    max-height: 0;
+    overflow-y: hidden;
+    transition: all 0.5s ease-in-out;
+  }
+
+  label {
+    color: #171717;
+    font-size: 20px;
+    font-family: var(--poppins-medium);
+    margin-bottom: 0;
+
+    @media screen and (width <= 992px) {
+      margin-bottom: 8px;
+    }
+  }
+
+  .contactinput,
+  .contactarea {
+    border-bottom: 1px solid #b0b0b0 !important;
+    border-radius: 0 !important;
+
+    // padding: 8px 0px !important;
+    color: #2a2a2a;
+    font-size: 20px;
+    font-weight: var(--fw-500);
+    line-height: 1;
+
+    &:focus {
+      border-bottom: 1px solid #2a2a2a !important;
+      box-shadow: none;
+    }
+
+    &:invalid {
+      color: #6d6d6d !important;
+    }
+
+    @media screen and (width <= 992px) {
+      font-size: 14px;
+      font-weight: var(--fw-400);
+    }
+
+    option {
+      padding-left: 4px;
+    }
+  }
+
+  .contactarea {
+    border-radius: 16px !important;
+    padding: 12px !important;
+    border: 1px solid #b0b0b0 !important;
+
+    &:focus {
+      border: 1px solid #2a2a2a !important;
+    }
+  }
+
+  .num {
+    color: #2a2a2a;
+    font-size: 20px;
+    font-weight: var(--fw-500);
+    padding: 8px;
+    border-bottom: 1px solid #2a2a2a;
+
+    @media screen and (width <= 768px) {
+      font-size: 14px;
+    }
+  }
+
+  .err {
+    color: rgb(199 8 8);
+    font-size: 12px;
+  }
+
+  .rotate {
+    transition: all 0.3s ease-in-out;
+  }
+
+  .rotateicon {
+    rotate: 180deg;
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+.formgroup {
+  margin-bottom: 24px;
+  overflow-x: hidden;
+}

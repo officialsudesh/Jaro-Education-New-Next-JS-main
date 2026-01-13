@@ -1,0 +1,78 @@
+.stickyNav {
+  position: sticky;
+  width: 100%;
+  background: white;
+  z-index: 1000;
+  padding: 10px 0;
+  box-shadow: none;
+  transition: all 0.3s ease;
+  top: 75px;
+}
+@media (min-width: 768px) {
+  .stickyNav {
+    top: 90px;
+  }
+}
+.stickyNav.sticky {
+  top: 90px;
+  position: fixed;
+  transition: all 1s ease;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+@media only screen and (max-width: 767px) {
+  .stickyNav.sticky {
+    top: 75px;
+  }
+}
+.stickyNav ul {
+  display: flex;
+  white-space: nowrap;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  width: 100%;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  text-align: center;
+  scrollbar-width: none;
+}
+@media (min-width: 768px) {
+  .stickyNav ul {
+    padding: 0 60px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+.stickyNav li {
+  padding: 15px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.5490196078);
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+}
+@media (min-width: 768px) {
+  .stickyNav li {
+    font-size: 16px;
+    line-height: 16px;
+  }
+}
+.stickyNav li:hover {
+  color: var(--blue-lght);
+}
+.stickyNav .active {
+  border-bottom: 2px solid var(--blue-lght);
+  color: var(--blue-lght);
+}
+
+/* Make the navigation sticky only after banner */
+@media (max-width: 767px) {
+  .jar-mob-innerspace {
+    padding-inline: 0.8rem;
+  }
+}/*# sourceMappingURL=investor.module.css.map */

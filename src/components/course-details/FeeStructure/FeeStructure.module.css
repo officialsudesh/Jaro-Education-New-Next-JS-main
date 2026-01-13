@@ -1,0 +1,48 @@
+.jar-structure-grid {
+  display: grid;
+  gap: 25px;
+}
+@media (min-width: 768px) {
+  .jar-structure-grid {
+    gap: 40px;
+    grid-template-columns: minmax(0, 333px) 1fr;
+  }
+}
+.jar-structure-grid__left ul {
+  gap: 15px !important;
+}
+
+@media (min-width: 768px) {
+  .jar-fee-fig {
+    height: 100%;
+  }
+  .jar-fee-fig img {
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+}
+
+.jar-cards-group {
+  display: grid;
+  gap: 15px;
+}
+@media (min-width: 768px) {
+  .jar-cards-group {
+    gap: 25px;
+    grid-template-columns: minmax(0, 299px) 1fr;
+  }
+}
+
+.jar-cardprice {
+  padding: 1.2rem 1.2rem;
+  color: var(--bg_black);
+}
+@media (min-width: 768px) {
+  .jar-cardprice {
+    padding: 2rem 1.8rem;
+  }
+}
+.jar-cardprice__text {
+  color: #6B6A6A;
+}/*# sourceMappingURL=FeeStructure.module.css.map */

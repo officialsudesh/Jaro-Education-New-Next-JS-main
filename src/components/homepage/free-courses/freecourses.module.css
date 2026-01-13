@@ -1,0 +1,245 @@
+.free_courses_response h3 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+.free_courses_response .free_response_card {
+  margin-bottom: 24px;
+}
+.free_courses_response .free_response_card .free_course_icon {
+  border-radius: 32px 32px 0 0;
+}
+.free_courses_response .free_response_card .course_body {
+  border-radius: 0 0 32px 32px;
+  background-color: #f63d44;
+}
+.free_courses_response .free_response_card .course_body:nth-of-type(even) {
+  background-color: #145eff;
+}
+.free_courses_response .free_response_card .course_body span {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 400;
+}
+.free_courses_response .free_response_card .course_body p {
+  font-size: 18px;
+  color: #fff;
+  margin: 4px 0 16px 0;
+  font-weight: 600;
+}
+.free_courses_response .free_response_card .course_body ul li {
+  font-size: 12px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-right: 20px;
+}
+.free_courses_response .free_response_card .course_body ul li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 10px;
+  background-color: #fff;
+  height: 100%;
+  width: 1px;
+}
+.free_courses_response .free_response_card .course_body a {
+  display: block;
+  font-size: 14px;
+  color: #171717;
+  border-radius: 24px;
+  border: 1px solid #171717;
+  background-color: #fff;
+  padding: 12px 24px;
+  text-align: center;
+  transition: 0.6s all ease;
+}
+.free_courses_response .free_response_card .course_body a:hover {
+  background-color: #ffcf24;
+}
+
+.leftCards li .course_card,
+.rightCards li .course_card,
+.middleCards li .course_card,
+.free_courses_response li .course_card {
+  border-radius: 28px;
+  overflow: hidden;
+  margin: 18px 0;
+}
+.leftCards li .course_card .course_body,
+.rightCards li .course_card .course_body,
+.middleCards li .course_card .course_body,
+.free_courses_response li .course_card .course_body {
+  border-radius: 0 0 28px 28px;
+}
+.leftCards li:nth-child(4n+1) .course_body,
+.rightCards li:nth-child(4n+1) .course_body,
+.middleCards li:nth-child(4n+1) .course_body,
+.free_courses_response li:nth-child(4n+1) .course_body {
+  background-color: #122c91;
+}
+.leftCards li:nth-child(4n+2) .course_body,
+.rightCards li:nth-child(4n+2) .course_body,
+.middleCards li:nth-child(4n+2) .course_body,
+.free_courses_response li:nth-child(4n+2) .course_body {
+  background-color: #d527b7;
+}
+.leftCards li:nth-child(4n+3) .course_body,
+.rightCards li:nth-child(4n+3) .course_body,
+.middleCards li:nth-child(4n+3) .course_body,
+.free_courses_response li:nth-child(4n+3) .course_body {
+  background-color: #145eff;
+}
+.leftCards li:nth-child(4n) .course_body,
+.rightCards li:nth-child(4n) .course_body,
+.middleCards li:nth-child(4n) .course_body,
+.free_courses_response li:nth-child(4n) .course_body {
+  background-color: #134e6f;
+}
+.leftCards li .course_body,
+.rightCards li .course_body,
+.middleCards li .course_body,
+.free_courses_response li .course_body {
+  border-radius: 0 0 32px 32px;
+  background-color: #122c91;
+}
+.leftCards li .course_body span,
+.rightCards li .course_body span,
+.middleCards li .course_body span,
+.free_courses_response li .course_body span {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 400;
+}
+.leftCards li .course_body p,
+.rightCards li .course_body p,
+.middleCards li .course_body p,
+.free_courses_response li .course_body p {
+  font-size: 20px;
+  color: #fff;
+  margin: 8px 0 16px 0;
+  font-weight: 600;
+}
+.leftCards li .course_body ul li,
+.rightCards li .course_body ul li,
+.middleCards li .course_body ul li,
+.free_courses_response li .course_body ul li {
+  font-size: 12px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: 0 20px 24px 0;
+}
+.leftCards li .course_body ul li:not(:last-child)::before,
+.rightCards li .course_body ul li:not(:last-child)::before,
+.middleCards li .course_body ul li:not(:last-child)::before,
+.free_courses_response li .course_body ul li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -10px;
+  background-color: #fff;
+  height: 100%;
+  width: 1px;
+}
+.leftCards li .course_body a,
+.rightCards li .course_body a,
+.middleCards li .course_body a,
+.free_courses_response li .course_body a {
+  display: block;
+  font-size: 14px;
+  color: #171717;
+  border-radius: 24px;
+  border: 1px solid #171717;
+  background-color: #fff;
+  padding: 12px 24px;
+  text-align: center;
+  transition: 0.6s all ease;
+}
+.leftCards li .course_body a:hover,
+.rightCards li .course_body a:hover,
+.middleCards li .course_body a:hover,
+.free_courses_response li .course_body a:hover {
+  background-color: #ffcf24;
+}
+
+.middleCards li:nth-child(4n+1) .course_body {
+  background-color: #145eff;
+}
+.middleCards li:nth-child(4n+2) .course_body {
+  background-color: #122c91;
+}
+.middleCards li:nth-child(4n+3) .course_body {
+  background-color: #134e6f;
+}
+.middleCards li:nth-child(4n) .course_body {
+  background-color: #d527b7;
+}
+
+.free_courses_response .course_card {
+  border-radius: 28px;
+  overflow: hidden;
+  margin: 18px 0;
+}
+.free_courses_response .course_card .course_body {
+  border-radius: 0 0 28px 28px;
+}
+.free_courses_response:nth-child(4n+1) .course_body {
+  background-color: #122c91;
+}
+.free_courses_response:nth-child(4n+2) .course_body {
+  background-color: #d527b7;
+}
+.free_courses_response:nth-child(4n+3) .course_body {
+  background-color: #145eff;
+}
+.free_courses_response:nth-child(4n) .course_body {
+  background-color: #134e6f;
+}
+.free_courses_response .course_body {
+  border-radius: 0 0 32px 32px;
+  background-color: #122c91;
+}
+.free_courses_response .course_body span {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 400;
+}
+.free_courses_response .course_body p {
+  font-size: 20px;
+  color: #fff;
+  margin: 8px 0 16px 0;
+  font-weight: 600;
+}
+.free_courses_response .course_body ul li {
+  font-size: 12px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: 0 20px 24px 0;
+}
+.free_courses_response .course_body ul li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -10px;
+  background-color: #fff;
+  height: 100%;
+  width: 1px;
+}
+.free_courses_response .course_body a {
+  display: block;
+  font-size: 14px;
+  color: #171717;
+  border-radius: 24px;
+  border: 1px solid #171717;
+  background-color: #fff;
+  padding: 12px 24px;
+  text-align: center;
+  transition: 0.6s all ease;
+}
+.free_courses_response .course_body a:hover {
+  background-color: #ffcf24;
+}/*# sourceMappingURL=freecourses.module.css.map */

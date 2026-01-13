@@ -1,0 +1,54 @@
+.jar-media-grid {
+  display: grid;
+  background: var(--Torea-Bay-50);
+  position: relative;
+  overflow: hidden;
+  padding: 1.8rem 1.22rem;
+}
+@media (max-width: 767px) {
+  .jar-media-grid img {
+    border-radius: var(--border-radius-24);
+  }
+}
+@media (min-width: 768px) {
+  .jar-media-grid {
+    padding: 0;
+    grid-template-columns: 1fr minmax(0, 744px);
+  }
+}
+
+.jar-media-leftcnt {
+  display: grid;
+  gap: 10px;
+}
+@media (min-width: 768px) {
+  .jar-media-leftcnt {
+    gap: 20px;
+    padding-inline: 6rem;
+  }
+}
+.jar-media-leftcnt .btnBlueOrg {
+  margin-right: inherit !important;
+}
+@media (max-width: 767px) {
+  .jar-media-leftcnt a {
+    width: 100%;
+  }
+}
+@media (max-width: 767px) {
+  .jar-media-leftcnt p {
+    font-size: 16px !important;
+    line-height: 25px;
+  }
+}
+
+.jar-media-fig img {
+  height: 332px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+@media (min-width: 768px) {
+  .jar-media-fig img {
+    height: 650px !important;
+  }
+}/*# sourceMappingURL=DRHP.module.css.map */

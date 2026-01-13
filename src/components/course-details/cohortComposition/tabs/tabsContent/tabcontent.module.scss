@@ -1,0 +1,72 @@
+@use "../../../../../styles/customStyles/functions";
+
+.jar-tabs-blocklist {
+    ul {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px !important;
+    }
+
+    li {
+       color: #333 !important;
+       margin-left: 15px;
+       padding-left: 0;
+    }
+}
+
+.jar-keypoint-list {
+    display: flex;
+    justify-content: space-between;
+    border: 1.26px solid #CFECFF;
+    padding: 1rem 2rem;
+    margin-block: 2rem;
+
+    &__item {
+        text-align: center;
+    }
+
+    &__des {
+        line-height: 34px;
+    }
+}
+
+.jar-tabcards-container {
+    display: grid;
+    gap: 20px;
+
+    @include functions.respond(small) {
+        grid-template-columns: 1fr minmax(0, 340px);
+    }
+}
+
+.jar-industry-wraper {
+    display: grid;
+    gap:15px;
+
+    @include functions.respond(small) {
+        gap:20px;
+    }
+}
+
+.jar-exprience-profiles {
+    display: grid;
+    align-items: center;
+    gap: 20px;
+
+    @include functions.respond(small) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    &__cnt {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+
+.jar-cardheading {
+    @include functions.respond(mobile) {
+        font-size: 24px;
+        line-height: 33.3px;
+    }
+}

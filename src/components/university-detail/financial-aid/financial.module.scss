@@ -1,0 +1,65 @@
+.financial_aid{
+    h6{
+        margin-bottom: 65px;
+
+        @media only screen and (width <=767px){
+            font-weight: 600;
+            margin-bottom: 32px;
+        }
+
+    }
+
+    .skill_calculator {
+        border-radius: 32px;
+        border: 1.259px solid #DEE5F6;
+        background-color: #FFF;
+        box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+        padding: 32px;
+        text-align: center;
+        display: block;
+        transition: 0.5s all ease;
+
+        p {
+            color: #535353;
+            font-size: 18px;
+            font-weight: 400;
+            margin: 40px 0;
+            line-height: 1.6;
+
+            @media only screen and (width <=767px){
+                font-size: 16px;
+                margin: 20px 0 40px;
+            }
+        }
+
+        &:hover {
+            background-color: rgb(229 244 255 / 50%);
+            border: 1px solid #E8E8E8;
+        }
+    }
+}
+
+
+.custom-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; // Two equal columns
+    gap: 20px; // Space between columns (optional)
+    
+    .full-content {
+        background-color: lightblue; // Visualization
+        padding: 20px;
+    }
+
+    .half-content-container {
+        display: grid;
+        grid-template-rows: 1fr 1fr; // Two equal rows
+        gap: 10px; // Space between rows
+
+        .half-content {
+            background-color: lightcoral; // Visualization
+            padding: 20px;
+        }
+    }
+}
+
+

@@ -1,0 +1,28 @@
+.skills{
+    h2{
+        font-size: 36px;color: 263238;
+
+        @media screen and (width <= 768px) {font-size: 24px;}
+    }
+
+    h4{
+        color: #333;max-width: 1144px;
+
+        @media screen and (width <= 768px) {font-size: 14px;margin:32px 0;}
+    }
+
+    .pillsbuttons{
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        p{
+            border-radius: 32px;
+            border: 1px solid #A0A0A0;
+            padding: 10px 32px;
+            font-weight: 500;
+            color: #263238;
+        }
+    }
+}

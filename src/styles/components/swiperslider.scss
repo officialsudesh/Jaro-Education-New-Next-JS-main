@@ -1,0 +1,44 @@
+
+  .custom-pagination .swiper-pagination-bullet {
+    width: 46px !important;
+    height: 4px !important;
+    background-color: rgba($color: #0029A6, $alpha: 15%);
+    opacity: 1;
+    transition: background-color 0.3s ease;
+    border-radius: 16px;
+  }
+  
+  .custom-pagination .swiper-pagination-bullet-active {
+    background-color: #0029A6; // Change to your brand color
+  }
+
+  .jar-slider-fit {
+    .swiper-slide {
+      height: auto !important;
+    }
+  }
+
+  .jar-slider-vr {
+    height: 480px;
+  }
+
+  .swiper-wrapper {
+    transition-timing-function:linear!important;    
+   transition-timing-function:linear!important; 
+   position: relative;
+   will-change: transform;
+ }
+
+ .swiper-scrollbar {
+  background: #0029A6 !important;
+  height: 5px !important;
+  border-radius: 5px;
+  top: 2px !important;
+}
+
+.swiper-scrollbar-drag {
+  background: #0029A6 !important;
+  border-radius: 6px;
+  height: 10px !important;
+  top: -3px !important;
+}

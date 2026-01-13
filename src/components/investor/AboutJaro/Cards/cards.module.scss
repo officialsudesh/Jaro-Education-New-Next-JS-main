@@ -1,0 +1,90 @@
+@use "../../../../styles/customStyles/functions";
+
+.info-cards {
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+
+  @include functions.respond(small) {
+      gap: 1.2rem;
+      display: grid;
+  }
+
+    &__des {
+        line-height: 170%;
+        letter-spacing: -0.4px;
+    }
+
+    &.fullwidth {
+      @include functions.respond(small) {
+        grid-template-columns: minmax(0, 590px) 1fr;
+      }
+    }
+  
+    &.halfwidth {
+      @include functions.respond(small) {
+        grid-template-columns: 1fr;
+      }
+    }
+}
+
+.jar-card {
+    border-radius: 30.214px;
+    border: 1.259px solid #DEE5F6;
+    box-shadow: 16px 16px 60px 0 rgb(0 41 166 / 15%);
+    padding: 30px 20px;
+    color: var(--white);
+
+    @include functions.respond(small) {
+      padding: 32px;
+    }
+
+  &:first-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+
+    @include functions.respond(small) {
+      gap: 30px;
+      grid-column: span 1; 
+      grid-row: span 2;
+
+      // height: 85%;
+    }
+  }
+
+  &:nth-child(2),
+  &:nth-child(3) {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+ 
+.jar-tags-container {
+    display: flex;
+    gap: 10px;
+
+    @include functions.respond(mobile) {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    @include functions.respond(small) {
+      gap: 20px;
+    }
+}
+
+.jar-tag {
+    background: var(--white);
+    color: var(--dark_green);
+    display: inline-block;
+    padding: 0.8rem 2.5rem;
+    border-radius: var(--border-radius-24);
+
+    @include functions.respond(small) {
+
+    }
+}
+  

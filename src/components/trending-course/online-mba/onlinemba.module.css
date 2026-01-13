@@ -1,0 +1,68 @@
+.onlinemba {
+  padding: 0 32px;
+  margin-bottom: 52px;
+}
+@media screen and (max-width: 768px) {
+  .onlinemba {
+    padding: 0 16px;
+  }
+}
+.onlinemba .bg_blueee {
+  background-color: #0029A6;
+  border-radius: 32px;
+  padding: 80px 80px 20px;
+}
+.onlinemba .bg_blueee h2 {
+  font-size: 36px;
+  margin-bottom: 60px;
+}
+.onlinemba .bg_blueee h2 span {
+  color: #FFCF24;
+}
+@media screen and (max-width: 768px) {
+  .onlinemba .bg_blueee h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+}
+.onlinemba .bg_blueee .gridss {
+  -moz-column-count: 4;
+       column-count: 4;
+  -moz-column-gap: 68px;
+       column-gap: 68px;
+}
+.onlinemba .bg_blueee .gridss .gridss_card {
+  padding-bottom: 68px;
+}
+@media screen and (max-width: 768px) {
+  .onlinemba .bg_blueee .gridss .gridss_card {
+    padding-bottom: 32px;
+  }
+}
+.onlinemba .bg_blueee .gridss .gridss_card h5 {
+  font-weight: 700;
+}
+@media screen and (max-width: 768px) {
+  .onlinemba .bg_blueee .gridss .gridss_card h5 {
+    font-size: 24px;
+  }
+}
+.onlinemba .bg_blueee .gridss .gridss_card p {
+  max-width: 238px;
+}
+@media screen and (max-width: 768px) {
+  .onlinemba .bg_blueee .gridss {
+    -moz-column-count: unset;
+         column-count: unset;
+  }
+}
+@media screen and (max-width: 768px) {
+  .onlinemba .bg_blueee {
+    padding: 32px 32px 0;
+  }
+}
+@media screen and (max-width: 768px) {
+  .onlinemba {
+    margin-bottom: 0;
+  }
+}/*# sourceMappingURL=onlinemba.module.css.map */

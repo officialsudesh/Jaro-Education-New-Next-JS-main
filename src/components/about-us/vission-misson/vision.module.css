@@ -1,0 +1,28 @@
+.visionMission {
+  border-radius: 32px;
+  border: 1px solid #DEE5F6;
+  background: #FFF;
+  box-shadow: 0px 0px 60px 0px rgba(0, 41, 166, 0.15);
+  padding: 32px 40px;
+  height: 100%;
+}
+@media only screen and (max-width: 767px) {
+  .visionMission {
+    height: auto;
+    margin-bottom: 16px;
+  }
+}
+.visionMission h5 {
+  color: #2A2A2A;
+  font-size: 36px;
+  font-weight: 500;
+  font-family: var(--raleway-ff);
+  text-align: center;
+  margin-bottom: 16px;
+}
+.visionMission p {
+  color: #171717;
+  font-size: 20px;
+  line-height: 1.7;
+  font-weight: 400;
+}/*# sourceMappingURL=vision.module.css.map */

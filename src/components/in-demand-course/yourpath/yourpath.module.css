@@ -1,0 +1,158 @@
+.yourpath {
+  position: relative;
+}
+.yourpath::before {
+  content: "";
+  border-radius: 813px;
+  background: rgba(229, 244, 255, 0.5);
+  filter: blur(66px);
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 813px;
+  height: 813px;
+  z-index: -1;
+}
+@media screen and (max-width: 768px) {
+  .yourpath::before {
+    display: none;
+  }
+}
+.yourpath h2 {
+  font-size: 36px;
+  color: #373737;
+  margin-bottom: 7px;
+}
+@media screen and (max-width: 992px) {
+  .yourpath h2 {
+    margin-bottom: 32px;
+    font-size: 24px;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .yourpath h2 {
+    margin-bottom: 32px;
+  }
+}
+.yourpath .yourpathgrid {
+  gap: 32px;
+}
+.yourpath .yourpathgrid::before {
+  content: "";
+  background-image: url(../../../../public/svgs/vecnumbera.svg);
+  max-width: 331px;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 50%;
+  top: 100px;
+  transform: translateX(-50%);
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+@media screen and (max-width: 992px) {
+  .yourpath .yourpathgrid::before {
+    display: none;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .yourpath .yourpathgrid::before {
+    display: none;
+  }
+}
+.yourpath .yourpathgrid .yourcard {
+  max-width: 485px;
+  width: 100%;
+  padding: 32px;
+  border-radius: 32px;
+  border: 1.259px solid #DEE5F6;
+  background: #FFF;
+  box-shadow: 0px 0px 60px 0px rgba(0, 41, 166, 0.15);
+}
+.yourpath .yourpathgrid .yourcard:nth-child(2) {
+  margin-top: 126px;
+}
+.yourpath .yourpathgrid .yourcard:nth-child(1) {
+  margin-top: 35px;
+}
+.yourpath .yourpathgrid .yourcard h4 {
+  font-weight: 400;
+  color: #181822;
+  padding: 0 0 10px;
+}
+@media screen and (max-width: 768px) {
+  .yourpath .yourpathgrid .yourcard h4 {
+    font-size: 17px;
+    padding: 20px 0 10px;
+  }
+}
+.yourpath .yourpathgrid .yourcard ol {
+  padding-bottom: 10px;
+  margin-left: 17px;
+}
+.yourpath .yourpathgrid .yourcard ol li {
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+  list-style-type: disc;
+}
+.yourpath .yourpathgrid .yourcard ul li {
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+  position: relative;
+  padding-left: 27px;
+  line-height: 160%;
+}
+.yourpath .yourpathgrid .yourcard ul li::before {
+  content: "";
+  background-image: url(../../../../public/svgs/red-check.svg);
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.yourpath .yourpathgrid .yourcard p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+  padding-bottom: 10px;
+  padding-left: 27px;
+  line-height: 160%;
+}
+.yourpath .yourpathgrid .yourcard span {
+  border-radius: 50%;
+  background: var(--Torea-Bay-900, #0029A6);
+  color: var(--Sunglow-400, #FFCF24);
+  text-align: center;
+  padding: 8px 18px;
+  font-size: 18px;
+  font-weight: 600;
+  max-width: 50px;
+  max-height: 50px;
+  margin-bottom: 20px;
+}
+@media screen and (max-width: 992px) {
+  .yourpath .yourpathgrid {
+    gap: 16px;
+    justify-content: center !important;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .yourpath .yourpathgrid {
+    justify-content: center !important;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .yourcard {
+    margin-top: 0 !important;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .yourcard {
+    margin-top: 0 !important;
+  }
+}/*# sourceMappingURL=yourpath.module.css.map */

@@ -1,0 +1,59 @@
+.aboutBannerContent {
+  z-index: 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, #151515 0%, rgb(0 0 0 / 1%) 100%);
+    border-radius: 0 0 10px;
+    opacity: 0.6;
+
+    // z-index: 1;
+    @media only screen and (width <= 767px) {
+      width: 100%;
+      height: 100%;
+      border-radius: 32px;
+    }
+  }
+
+  .bannerImage {
+    transition: 0.5s all ease;
+
+    @media only screen and (width <= 767px) {
+      border-radius: 32px;
+      height: 380px;
+      object-fit: cover;
+    }
+  }
+
+  h2 {
+    color: #f6f6f6;
+    font-size: 64px;
+    font-weight: 600;
+    font-family: var(--raleway-ff);
+    line-height: 1.4;
+    width: 100%;
+    max-width: 400px;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 2;
+    border-left: 16px solid #ffcf24;
+    padding-left: 40px;
+
+    @media only screen and (width <= 767px) {
+      top: 75%;
+      font-size: 32px;
+    }
+
+    span {
+      color: #ffcf24;
+    }
+  }
+}

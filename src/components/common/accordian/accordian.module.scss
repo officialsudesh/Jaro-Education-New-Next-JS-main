@@ -1,0 +1,47 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-accordian {
+  border-radius: 0;
+
+  &__item {
+    border-left: 0;
+    border-right: 0;
+  }
+
+    &__heading {
+        font-size: 18px !important;
+        line-height: 28px !important;
+        color: var(--black);
+        font-weight: var(--fw-500) !important;
+
+        @include functions.respond(small) {
+            font-size: 22px !important;
+            line-height: 28px !important;
+        }
+
+        @include functions.respond(mobile) {
+            width: min(100%, 270px);
+        }
+    }
+
+  &__body {
+    color: var(--gray);
+    padding : {
+      top: 0;
+      left: 0.5rem;
+      bottom: 1.5rem;
+    }
+  }
+
+  p{
+    margin-bottom: 6px;
+  }
+
+  ul{
+    padding-left: 22px;
+    
+    li{
+      list-style: disc;
+    }
+  }
+}

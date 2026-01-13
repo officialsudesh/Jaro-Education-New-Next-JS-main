@@ -1,0 +1,56 @@
+.path_posible {
+  position: relative;
+}
+.path_posible::before {
+  content: "";
+  border-radius: 813px;
+  background: rgba(229, 244, 255, 0.5);
+  filter: blur(66px);
+  position: absolute;
+  top: -141px;
+  left: -180px;
+  width: 813px;
+  height: 413px;
+  z-index: -1;
+}
+@media screen and (max-width: 768px) {
+  .path_posible::before {
+    display: none;
+  }
+}
+.path_posible h2 {
+  margin-bottom: 43px;
+  font-size: 36px;
+}
+@media screen and (max-width: 768px) {
+  .path_posible h2 {
+    font-size: 24px;
+    margin-bottom: 27px;
+  }
+}
+.path_posible ul {
+  -moz-column-count: 3;
+       column-count: 3;
+  padding: 0 32px;
+}
+@media screen and (max-width: 768px) {
+  .path_posible ul {
+    -moz-column-count: unset;
+         column-count: unset;
+  }
+}
+.path_posible ul li {
+  padding: 0 0 20px 8px;
+  position: relative;
+}
+.path_posible ul li::before {
+  content: "";
+  background-image: url(../.././../../public/svgs/yellow-check.svg);
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  left: -27px;
+  top: -3px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}/*# sourceMappingURL=possblepath.module.css.map */

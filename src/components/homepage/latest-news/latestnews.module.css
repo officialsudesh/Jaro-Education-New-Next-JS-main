@@ -1,0 +1,94 @@
+.latest_news h5 span {
+  color: #0029A6;
+}
+.latest_news .news_card {
+  border-radius: 32px;
+  border: 1.259px solid #DEE5F6;
+  background-color: #FFF;
+  box-shadow: 0px 0px 60px 0px rgba(253, 253, 253, 0.15);
+  padding: 32px;
+}
+@media only screen and (max-width: 767px) {
+  .latest_news .news_card {
+    padding: 16px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .latest_news .news_card img {
+    height: 198px;
+    border-radius: 16px;
+  }
+}
+.latest_news .news_card ul {
+  margin: 24px 0 16px 0;
+}
+.latest_news .news_card ul li {
+  color: #4C4C4C;
+  font-size: 12px;
+  font-weight: 400;
+  padding-right: 12px;
+  margin-right: 12px;
+  position: relative;
+}
+.latest_news .news_card ul li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  right: 0;
+  background-color: #4C4C4C;
+  height: 55%;
+  width: 1px;
+}
+.latest_news .news_card ul li span {
+  color: #592EA9;
+}
+.latest_news .news_card h5 {
+  color: #232536;
+  font-size: 24px;
+  font-weight: 700;
+  font-family: var(--raleway-ff);
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  line-clamp: 2;
+  overflow: hidden;
+}
+@media only screen and (max-width: 767px) {
+  .latest_news .news_card h5 {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+}
+.latest_news .news_card p {
+  color: #6D6E76;
+  margin: 26px 0 24px 0;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-height: 45px;
+  min-height: 45px;
+}
+@media only screen and (max-width: 767px) {
+  .latest_news .news_card p {
+    margin-top: 16px;
+  }
+}
+.latest_news .news_card a {
+  color: #092A15;
+  font-size: 14px;
+  display: inline-block;
+  border-radius: 24px;
+  border: 1px solid var(--Woodsmoke-950, #171717);
+  background: var(--color-white-solid, #FFF);
+  padding: 12px 24px;
+}
+@media only screen and (max-width: 767px) {
+  .latest_news .news_card a {
+    font-size: 16px;
+    display: block;
+    text-align: center;
+  }
+}/*# sourceMappingURL=latestnews.module.css.map */

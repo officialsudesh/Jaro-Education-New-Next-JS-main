@@ -1,0 +1,106 @@
+.skillTabs {
+    .skillContainer {
+        max-width: 1200px;
+    }
+
+    .skillItem{
+        &:last-child{
+            .skillLink::before{
+                content: none;
+            }
+        }
+
+        .skillLink {
+            position: relative;
+            z-index: 0;
+
+            @media only screen and (width <=767px){
+                padding: 0 0 20px;
+                
+            }
+
+            @media only screen and (width <= 767px) {
+                .skillItem{
+                    &:last-child 
+                    {
+                        .skillLink {
+                            padding: 0 !important;
+                        }
+                    }
+                }
+            }
+            
+            &::before {
+                content: '';
+                position: absolute;
+                top: 65px;
+                left: 27px;
+                height: 100%;
+                z-index: -1;
+                border-left: 2px dashed #145EFF;
+
+                @media only screen and (width <=767px){
+                    left: 12px;
+                    top: 40px;
+                }
+                
+            }
+           
+            .skillCard {
+                display: flex;
+                align-items: baseline;
+
+                span {
+                    color: #F6F6F6;
+                    font-size: 14px;
+                    width: 24px;
+                    height: 24px;
+                    border-radius: 50%;
+                    background-color: #145EFF;
+                    flex: none;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                .skillContent {
+                    border-radius: 32px;
+                    border: 1.259px solid #DEE5F6;
+                    background: #FFF;
+                    padding: 32px;
+                    margin-left: 20px;
+                    transition: all 0.3s ease-in-out;
+
+                    h6 {
+                        color: #2B2A2A;
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 1.4;
+                        margin-bottom: 10px;
+                    }
+
+                    p {
+                        color: #616161;
+                        font-size: 14px;
+                        font-weight: 400;
+                        line-height: 1.6;
+                    }
+                }
+            }
+
+            &[aria-selected="true"] {
+                .skillCard {
+                    span {
+                        background-color: #0029A6;
+                    }
+
+                    .skillContent {
+                        border: 1.259px solid #DEE5F6;
+                        background: #FFF;
+                        box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+                    }
+                }
+            }
+        }
+    }
+}

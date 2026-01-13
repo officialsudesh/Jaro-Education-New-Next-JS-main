@@ -1,0 +1,32 @@
+.higher_edcation{
+    border-radius: 32px;
+    background: #E5F4FF;
+    padding: 50px 58px;
+
+    @media screen and (width <= 768px) {
+        padding: 50px 20px 0;
+        margin-bottom: 32px;
+    }
+
+    h2{
+        font-size: 36px;
+        color: #0029A6;
+        max-width: 429px;
+        line-height: 140%;
+
+        @media screen and (width <= 768px) {font-size: 24px;}
+    }
+    p{max-width: 391px;margin: 31px 0; font-size: 14px;line-height: 160%;color: #6D6D6D;}
+
+    .enroll_btn{
+        border-radius: 30px;
+        background: #0029A6;
+        font-size: 18px;
+        font-weight: 400;
+        padding: 15px 30px; 
+    }
+
+    img{
+        @media screen and (width <= 768px) { margin-top: 48px;}
+    }
+}

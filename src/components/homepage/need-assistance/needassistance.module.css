@@ -1,0 +1,39 @@
+.grey_card {
+  border-radius: 32px;
+  background: #F6F6F6;
+  height: 100%;
+  padding: 100px 50px;
+  z-index: 0;
+  cursor: pointer;
+}
+.grey_card .bounce_in_on_hover {
+  display: inline-block;
+  vertical-align: middle;
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  transition-duration: 0.5s;
+  transition-timing-function: ease-in-out;
+  z-index: 1;
+  position: relative;
+}
+.grey_card .bounce_in_on_hover:hover, .grey_card .bounce_in_on_hover:focus, .grey_card .bounce_in_on_hover:active {
+  transform: scale(1.5) translate(15px, 20px); /* Moves slightly left */
+  transition-timing-function: cubic-bezier(0.47, 2.02, 0.31, -0.16);
+}
+.grey_card svg {
+  position: absolute;
+  top: 0rem;
+  bottom: 0;
+  right: 0;
+  z-index: -1 !important;
+}
+.grey_card .gradient_effect {
+  background-color: #89A7FF;
+  filter: blur(34.5px);
+  width: 74px;
+  height: 74px;
+  display: inline-block;
+  position: absolute;
+  top: 42%;
+  right: -26px;
+}/*# sourceMappingURL=needassistance.module.css.map */

@@ -1,0 +1,17 @@
+.contactvodeoplayer {
+  border-radius: 22px;
+  overflow: hidden;
+  position: relative;
+
+  .playicon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: -0.73px 0.73px 0.73px -1.46px rgb(255 255 255 / 35%) inset;
+    backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    overflow: hidden;
+  }
+}

@@ -1,0 +1,95 @@
+
+
+.aboutCareerCounselling{
+    h4{
+        font-size: 36px;
+        font-family: var(--raleway-ff);
+
+         @media only screen and (width <=767px){
+            font-size: 24px;
+            line-height: 1.5;
+            width: 100%;
+            max-width: 230px;
+            margin: 0 auto;
+        }
+    }
+
+    .careerSolution{
+        font-size: 24px;
+        color: #535353;
+        line-height: 1.4;
+        margin: 32px 0;
+        text-align: center;
+
+         @media only screen and (width <=767px){
+           font-size: 14px; 
+        }
+    }
+  
+    .careersGrids{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+        grid-template-rows: auto auto; 
+        gap: 20px; 
+
+        @media only screen and (width <=767px){
+            grid-template-columns: 1fr; 
+            grid-template-rows: auto;    
+        }
+
+        .careersCards{
+            padding: 32px 40px;
+            border-radius: 32px;
+            border: 1px solid #DEE5F6;
+            background: #FFF;
+            box-shadow: 0 0 60px 0 rgb(0 41 166 / 15%);
+            display: flex;
+            flex-direction: column;
+
+            //  &:nth-child(1) { 
+            //     grid-column: 1 / 3; 
+            //     grid-row:  1 ; 
+            // }
+            //  &:nth-child(4) { 
+            //     grid-column: 2 / 1; 
+            //     grid-row:  1 / span 2;                
+            // }
+
+            &:nth-child(5) { 
+                grid-column: 3; 
+                grid-row: 1 / span 2; 
+                height: 100%;
+
+                  @media only screen and (width <=767px){
+                    grid-column: auto;
+                    grid-row: auto; 
+                    height: auto; 
+                }
+            }
+            
+            h6{
+                color: #58595C;
+                font-size: 24px;
+                font-family: var(--raleway-ff);
+                line-height: 1.4;
+            }
+
+            p{
+                color: #58595C;
+                line-height: 1.6;
+                margin: 32px 0 16px;
+            }
+
+            .btncontainer{
+                display: flex;
+                flex-direction: column;
+                row-gap: 16px;
+                margin-top: auto; 
+
+                a{
+                    height: auto;
+                }
+            }
+        }
+    }
+}

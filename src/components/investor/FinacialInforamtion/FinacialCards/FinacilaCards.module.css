@@ -1,0 +1,73 @@
+.jar-imagethumanil__fig {
+  width: 100%;
+}
+@media (max-width: 767px) {
+  .jar-imagethumanil__fig {
+    border-radius: 0;
+    height: 369px;
+    -o-object-fit: cover;
+       object-fit: cover;
+    margin-top: 1.5rem;
+  }
+}
+.jar-imagethumanil__heading {
+  font-size: 18px;
+  line-height: 177%;
+}
+.jar-imagethumanil__body {
+  border-radius: var(--border-radius-32);
+  border: 0.783px solid rgba(255, 255, 255, 0.4);
+  background: rgba(0, 0, 0, 0.3);
+  background-blend-mode: luminosity;
+  -webkit-backdrop-filter: blur(14.8px);
+          backdrop-filter: blur(14.8px);
+  padding: 25px;
+  margin-top: -5rem !important;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 1rem;
+}
+@media (min-width: 768px) {
+  .jar-imagethumanil__body {
+    padding: 32px;
+    margin-top: -8rem !important;
+    margin: 0 2rem;
+  }
+}
+.jar-imagethumanil__body--white {
+  background: var(--white) !important;
+  margin-top: 0;
+  border: 1.259px solid #DEE5F6;
+  box-shadow: 16px 16px 60px 0px rgba(0, 41, 166, 0.15);
+  padding-block: 20px;
+}
+@media (min-width: 768px) {
+  .jar-imagethumanil__body--white {
+    margin-left: -6rem;
+    margin-top: 0rem !important;
+  }
+}
+.jar-imagethumanil__des {
+  line-height: 170%;
+}
+.jar-imagethumanil--horizontal {
+  display: grid;
+  align-items: center;
+}
+@media (min-width: 768px) {
+  .jar-imagethumanil--horizontal {
+    grid-template-columns: minmax(0, 645px) 1fr;
+  }
+}
+@media (max-width: 767px) {
+  .jar-imagethumanil--horizontal .jar-imagethumanil__fig {
+    height: 197px;
+    border-radius: var(--border-radius-32);
+  }
+}
+@media (max-width: 767px) {
+  .jar-imagethumanil--horizontal .jar-imagethumanil__body {
+    margin-top: -2.5rem !important;
+  }
+}/*# sourceMappingURL=FinacilaCards.module.css.map */

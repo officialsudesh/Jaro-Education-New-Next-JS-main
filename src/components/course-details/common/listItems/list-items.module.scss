@@ -1,0 +1,60 @@
+@use "../../../../styles/customStyles/functions";
+
+.jar-block-list {
+    display: grid;
+    gap: 30px;
+
+    @include functions.respond(mobile) {
+        gap: 25px;
+        font-size: 14px !important;
+        line-height: 22px;
+        padding-left: 1rem;
+    }
+
+    &__item {
+        list-style-type: disc;
+        line-height: 25px;
+        color: var(--sixth_black);
+        position: relative;
+
+        @include functions.respond(mobile) {
+            font-size: 16px;
+            line-height: 25px;
+        }
+
+        &--tick {
+            list-style-type: none !important;
+            padding-left: 1.4rem;
+            color: #F6F6F6;
+            gap: 15px !important;
+
+            li {
+                list-style-type: disc;
+
+                @include functions.respond(small) {
+                    margin-left: 1.4rem;
+                }
+            }
+        }
+    }
+
+    &--tick {
+        gap: 20px;
+
+        @include functions.respond(mobile) {
+            padding-left: 0.2rem;
+        }
+    }
+}
+
+.tick-icon {
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+.sub-list {
+    @include functions.respond(mobile) {
+        padding-left: 1.2rem;
+    }
+}

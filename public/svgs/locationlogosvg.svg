@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="120" viewBox="0 0 168 120" fill="none">
+  <g clip-path="url(#clip0_914_10193)">
+    <mask id="mask0_914_10193" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="168" height="120">
+      <path d="M168 0.00463867H0.799805V119.995H168V0.00463867Z" fill="white"/>
+    </mask>
+    <g mask="url(#mask0_914_10193)">
+      <path d="M0.799805 119.354H168" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M160.565 64.2595H8.07715" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M7.81152 46.4656H160.953" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M8.07715 119.354V46.3533" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M46.21 119.354V46.3533" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M63.1201 119.354V46.3533" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M160.687 119.354V46.3533" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M105.647 119.354V46.3533" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M122.558 119.354V46.3533" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M118.434 10.7761H109.749" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M114.089 0.00463867V4.61838" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M131.069 119.351V99.7424C131.069 98.3568 131.342 96.9848 131.873 95.7046C132.403 94.4245 133.18 93.2613 134.16 92.2816C135.14 91.3018 136.303 90.5246 137.583 89.9943C138.863 89.464 140.235 89.1912 141.621 89.1912C144.419 89.1914 147.102 90.3032 149.081 92.2819C151.059 94.2606 152.171 96.9442 152.171 99.7424V119.351" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M16.5928 119.351V99.7424C16.5928 96.9441 17.7044 94.2603 19.6832 92.2816C21.6619 90.3028 24.3457 89.1912 27.144 89.1912C29.9423 89.1914 32.6258 90.3032 34.6043 92.2819C36.5829 94.2606 37.6944 96.9442 37.6944 99.7424V119.351" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M71.21 119.351V84.8128C71.21 83.083 71.5507 81.3701 72.2127 79.772C72.8747 78.1739 73.845 76.7219 75.0681 75.4988C76.2913 74.2757 77.7435 73.3055 79.3416 72.6437C80.9398 71.9818 82.6526 71.6412 84.3824 71.6414C86.1121 71.6414 87.8248 71.9821 89.4228 72.644C91.0209 73.3059 92.4729 74.2761 93.696 75.4992C94.9191 76.7223 95.8893 78.1743 96.5512 79.7723C97.2131 81.3703 97.5538 83.0831 97.5538 84.8128V119.351" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M109.749 46.3255V8.96119C109.749 7.80954 110.207 6.70506 111.021 5.89072C111.835 5.07638 112.94 4.6189 114.091 4.6189C115.243 4.6189 116.347 5.07638 117.162 5.89072C117.976 6.70506 118.434 7.80954 118.434 8.96119V46.3255" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M59.0078 10.7761H50.3232" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M54.6631 0.00463867V4.61838" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M8.07715 55.8455H46.2056" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M122.558 55.8455H160.686" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M109.748 23.6218H59.0068" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M109.748 32.0701H59.0068" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M71.21 23.6218V32.0694" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M84.3232 23.6218V32.0694" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M97.5537 23.6218V32.0694" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+      <path d="M50.3193 46.3255V8.96119C50.3193 7.80954 50.7768 6.70506 51.5911 5.89072C52.4055 5.07638 53.51 4.6189 54.6616 4.6189C55.8132 4.6189 56.9177 5.07638 57.7321 5.89072C58.5464 6.70506 59.0039 7.80954 59.0039 8.96119V46.3255" stroke="black" stroke-width="0.983529" stroke-miterlimit="10"/>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="clip0_914_10193">
+      <rect width="167.2" height="119.991" fill="white" transform="translate(0.799805 0.00463867)"/>
+    </clipPath>
+  </defs>
+</svg>

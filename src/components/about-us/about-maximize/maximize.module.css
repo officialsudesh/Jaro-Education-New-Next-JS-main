@@ -1,0 +1,41 @@
+@media only screen and (max-width: 767px) {
+  .maximizeBanner {
+    height: 285px;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius: 32px;
+    -o-object-position: center;
+       object-position: center;
+  }
+}
+
+.maximizeCard {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 100px;
+  width: 405px;
+}
+@media only screen and (max-width: 767px) {
+  .maximizeCard {
+    top: 60%;
+    left: 0;
+    right: 0;
+    padding: 0 24px;
+    width: auto;
+  }
+}
+.maximizeCard h6 {
+  color: #F5F5F5;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: capitalize;
+  margin-bottom: 16px;
+  font-family: var(--raleway-ff);
+}
+@media only screen and (max-width: 767px) {
+  .maximizeCard h6 {
+    font-size: 24px;
+  }
+}/*# sourceMappingURL=maximize.module.css.map */

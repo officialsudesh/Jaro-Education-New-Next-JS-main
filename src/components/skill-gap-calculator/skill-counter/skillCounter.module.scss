@@ -1,0 +1,38 @@
+.skillCounter{
+    position: relative;
+    margin-bottom: 82px;
+
+    @media only screen and (width <= 767px){
+        margin-bottom: 0;
+    }
+
+
+    h3{
+        font-size: 36px;
+        font-family: var(--raleway-ff);
+        margin-bottom: 40px;
+        text-transform: capitalize;
+
+        @media only screen and (width <= 767px){
+            font-size: 24px;
+            font-weight: 600;
+        }
+    }
+
+   h4{
+        font-size: 72px;
+        color: #0029A6;
+        letter-spacing: 5px;
+        margin-bottom: 16px;
+        text-align: center;
+        font-style: italic;
+   }
+
+   p{
+        font-size: 20px;
+        color: #000;
+        font-weight: 400;
+        text-align: center;
+      
+   }
+}

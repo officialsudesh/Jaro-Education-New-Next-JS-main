@@ -1,0 +1,38 @@
+.skillCareers{
+    .skillDreamCard{
+        border-radius: 32px;
+        background: var(--Torea-Bay-50, #E5F4FF);
+        padding: 50px;
+
+        @media only screen and (width <=767px){
+          padding: 32px 16px;
+        }
+       
+        h4{
+            color:  #0029A6;
+            font-size: 36px;
+            font-weight: 500;
+            line-height: 1.4;
+            text-transform: capitalize;
+            width: min(100%, 390px);
+            
+        }
+
+        p{
+            color: #6D6D6D;
+            font-size: 14px;
+            margin: 32px 0;
+            width: min(100%, 390px);
+
+        }
+
+        .careerDreamImage{
+            @media only screen and (width <=767px){
+                height: 310px;
+                object-fit: cover;
+                border-radius: 32px;
+                margin-top: 32px;
+            }
+        }
+    }
+}

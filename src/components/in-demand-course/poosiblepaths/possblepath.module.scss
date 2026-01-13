@@ -1,0 +1,28 @@
+.path_posible{
+    position: relative;
+
+    &::before{
+        content: "";border-radius: 813px;background: rgb(229 244 255 / 50%);filter: blur(66px);position: absolute;top: -141px;left: -180px;width: 813px;height: 413px;z-index: -1;
+
+        @media screen and (width <= 768px) {display: none;}
+    }
+
+    h2{
+        margin-bottom: 43px;font-size: 36px;
+
+        @media screen and (width <= 768px) {font-size: 24px; margin-bottom: 27px;}
+    }
+
+    ul{
+        column-count: 3;
+        padding: 0 32px;
+
+        @media screen and (width <= 768px) { column-count: unset;}
+
+        li{
+            padding: 0 0 20px 8px;
+            position: relative;
+            &::before{content: "";background-image: url("../.././../../public/svgs/Checkmark_blue.svg");height: 30px;width: 30px;position: absolute;left: -27px;top:-3px; background-repeat: no-repeat;background-size: cover;}
+        }
+    }
+}

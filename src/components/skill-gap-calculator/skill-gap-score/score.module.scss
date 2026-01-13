@@ -1,0 +1,45 @@
+.skillGapScore{
+    @media only screen and (width <=767px){
+        margin-bottom: 10px;
+    }
+
+    h3{
+        color:  #373737;
+        font-size: 36px;
+        font-weight: 500;
+        margin-bottom: 64px;
+
+        @media only screen and (width <=767px){
+            font-size: 24px;
+            margin-bottom: 32px;
+        }
+    }
+
+    .skillGapCards{
+        border-radius: 32px;
+        border: 1.259px solid #DEE5F6;
+        background: #FFF;
+        padding: 32px;
+        text-align: center;
+        height: 100%;       
+
+        h4{
+            color: #2A2A2A;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+
+            @media only screen and (width <=767px){
+                font-size: 20px;
+                margin-bottom: 12px;
+            }
+        }
+
+        p{
+            color: #535353;
+            line-height: 1.6;
+        }
+
+
+    }
+}

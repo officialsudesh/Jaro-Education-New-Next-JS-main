@@ -1,0 +1,75 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-banner-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include functions.respond(mobile) {
+        align-items: center;
+    }
+
+    @include functions.respond(small) {
+        gap: 30px;
+        padding-inline: 1rem;
+        padding-block: 1rem;
+    }
+
+    @include functions.respond(medium) {
+        padding-inline: 5rem;
+        padding-block: 4rem;
+    }
+
+    &__logoinfo {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    &__rating {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    &__heading {
+        @include functions.respond(mobile) {
+            font-size: 32px;
+            line-height: 44px;
+        }
+    }
+}
+
+.jar-rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #3F3F3F;
+}
+
+.jar-btns-group,
+.jar-banner-contact, 
+.jar-enorll-profiles-conainer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.jar-banner-contact {
+    color: #263238;
+    gap: 5px;
+
+    a {
+        color: #263238;
+    }
+}
+
+.jar-enorll-profiles {
+    &-conainer {
+        padding-left: 10px;
+    }
+
+    img {
+        margin-left: -10px
+    }
+}

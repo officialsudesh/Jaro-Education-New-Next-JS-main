@@ -1,0 +1,95 @@
+@use "../../../../styles/customStyles/functions";
+
+.faculitycard {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0 auto;
+    border: 1px solid transparent;
+    padding: 1.5rem;
+    transition: box-shadow 0.3s ease, border 0.3s ease;
+    cursor: pointer;
+
+    @include functions.respond(mobile) {
+        // box-shadow: 0px 0px 60px 0px #0029A626;
+        border: 1.26px solid #DEE5F6;
+        height: 100%;
+
+        .faculitycard__svgpattern {
+            path {
+                stroke: #A9D8FF;
+                transition: stroke 0.3s ease; 
+            }
+        }
+    }
+
+
+    @include functions.respond(small) {
+        height: 100%;
+    }
+
+    &:hover {
+        box-shadow: 0 0 60px 0 #0029A626;
+        border: 1.26px solid #DEE5F6;
+
+        .faculitycard__svgpattern {
+            path {
+                stroke: #A9D8FF;
+                transition: stroke 0.3s ease; 
+            }
+        }
+    }
+
+    &__figwrap {
+        position: relative;
+        overflow: hidden;
+        padding: 20px;
+
+        img {
+            background: #E2EEFF;
+        }
+    }
+
+    &__svgpattern {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.faculityinfo {
+    display: grid;
+    gap: 5px;
+}
+
+.faculityname {
+    color: #2F2C4A;
+}
+
+.faculityposition {
+    color: #001666;
+}
+
+.faculityprofile {
+    border-radius: 50%;
+    width: 145px;
+    height: 145px;
+    object-fit: cover;
+}
+
+.faculitybio {
+    line-height: 16px;
+    display: -webkit-box;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 7;
+    line-clamp: 7;
+    p{font-size: 12px;}
+
+    @include functions.respond(mobile) {
+        -webkit-line-clamp: 5;
+        line-clamp: 5;
+    }
+}

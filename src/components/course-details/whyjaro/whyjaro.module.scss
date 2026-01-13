@@ -1,0 +1,60 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-slider-wrapper {
+    padding-inline: 2rem;
+    padding-block: 1rem;
+
+    @include functions.respond(mobile) {
+      padding-bottom: 0 !important;
+    }
+
+    @include functions.respond(small) {
+      padding-inline: 5rem;
+    }
+}
+
+/* Progress Bar */
+.progressBar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 40%;
+    background: var(--yellow);
+    border-radius: 4px;
+    overflow: hidden;
+
+    @include functions.respond(small) {
+      transform: translateY(-50%);
+      top: 50%;
+      height: 100%;
+    }
+  }
+  
+  .progressFill {
+    width: 100%;
+    background: var(--white);
+    transition: height 0.4s ease-in-out;
+  }
+
+  .jar-award-fig {
+    @include functions.respond(mobile) {
+        height: 214px;
+        object-fit: contain;
+    }
+  }
+
+  .jar-whyjar-heading {
+    @include functions.respond(mobile) {
+      font-size: 24px;
+      line-height: 150%;
+    }
+  }
+
+  .jar-sliderheading {
+    @include functions.respond(mobile) {
+      font-size: 20px;
+      line-height: 150%;
+      margin-top: 20px;
+    }
+  }

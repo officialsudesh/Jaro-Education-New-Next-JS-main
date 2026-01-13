@@ -1,0 +1,44 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-rewards {
+    display: grid;
+    background: var(--yellow);
+    gap: 30px;
+    align-items: center;
+    padding: 5rem 2rem;
+    border-radius: 170px;
+
+    @include functions.respond(small) {
+        margin: 0 1rem;
+        border-radius: 160px;
+        padding: 1rem 2rem;
+        grid-template-columns: minmax(0, 240px) 1fr;
+    }
+
+    &__des{
+        color: #505050;
+
+        @include functions.respond(mobile) {
+            font-size: 16px;
+            line-height: 25px;
+        }
+    }
+
+    &__cnt {
+        @include functions.respond(mobile) {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        @include functions.respond(small) {
+            padding-right: 5rem;
+        }
+    }
+
+    &__fig {
+        @include functions.respond(mobile) {
+            margin: 0 auto;
+        }
+    }
+}

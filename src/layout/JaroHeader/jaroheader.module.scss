@@ -1,0 +1,14 @@
+@use "../../styles/customStyles/functions";
+
+.jar-logoheader {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+
+    @include functions.respond(mobile) {
+        &__btn {
+            display: block !important;
+        }
+    }
+}

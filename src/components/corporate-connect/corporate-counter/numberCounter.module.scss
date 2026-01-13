@@ -1,0 +1,50 @@
+.corporate_counter{
+    position: relative;
+    margin-bottom: 82px;
+
+    @media only screen and (width <= 767px){
+        margin-bottom: 60px;
+    }
+
+    &::before{
+        content: '';
+        position: absolute;
+        top:-50px;
+        left: 50%;
+        width: 220px;
+        height: 1px;
+        transform: translateX(-50%);
+        background-color:  #000;
+
+        @media only screen and (width <= 767px){
+            top: -35px;
+         }
+
+    }
+
+   h4{
+        font-size: 72px;
+        color: #0029A6;
+        letter-spacing: 5px;
+        margin-bottom: 16px;
+        text-align: center;
+        font-style: italic;
+
+        @media only screen and (width <= 767px){
+           font-size: 32px;
+           letter-spacing: 2px;
+        }
+
+   }
+
+   p{
+        font-size: 20px;
+        color: #000;
+        font-weight: 400;
+        text-align: center;
+
+        @media only screen and (width <= 767px){
+            font-size: 12px;
+        }
+   }
+}

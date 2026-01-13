@@ -1,0 +1,100 @@
+@use "../../../../styles/customStyles/functions";
+
+.jar-imagethumanil {
+    &__fig{
+        width: 100%;
+
+        @include functions.respond(mobile) {
+            border-radius: 0;
+            height: 369px;
+            object-fit: cover;
+            margin-top: 1.5rem;
+        }
+    }
+
+    &__heading {
+        font-size: 18px;
+        line-height: 177%;
+
+        // font-weight: var(--fw-600);
+    }
+
+    &__body {
+        border-radius: var(--border-radius-32);
+        border: 0.783px solid rgb(255 255 255 / 40%);
+        background: rgb(0 0 0 / 30%);
+        background-blend-mode: luminosity;
+        backdrop-filter: blur(14.8px);
+        padding: 25px;
+        margin-top: -5rem !important;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin: 0 1rem;
+
+        @include functions.respond(small) {
+            padding: 32px;
+            margin-top: -8rem !important;
+            margin: 0 2rem;
+        }
+
+        @include functions.respond(mobile) {
+            padding: 20px;
+        }
+
+        &--white {
+            background: var(--white) !important;
+            margin-top: 0;
+            border: 1.259px solid #DEE5F6;
+            box-shadow: 16px 16px 60px 0 rgb(0 41 166 / 15%);
+            padding-block: 20px;
+
+            @include functions.respond(small) {
+                margin-left: -6rem;
+                margin-top: 0 !important;
+            }
+        }
+    }
+
+    &__des {
+        line-height: 170%;
+        min-height: 96px;
+        max-height: 96px;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        line-clamp: 4;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+
+        @include functions.respond(mobile) {
+            min-height: unset;
+            max-height: unset;
+            overflow: visible;
+            line-clamp: unset;
+            -webkit-line-clamp: unset;
+        }
+    }
+
+    &--horizontal {
+        display: grid;
+        align-items: center;
+
+        @include functions.respond(small) {
+            grid-template-columns: minmax(0, 645px) 1fr;
+        }
+
+        .jar-imagethumanil__fig{
+            @include functions.respond(mobile) {
+                height: 197px;
+                border-radius: var(--border-radius-32);
+            }
+        }
+
+        .jar-imagethumanil__body {
+            @include functions.respond(mobile) {
+                margin-top: -2.5rem !important;
+            }
+        }
+    }
+ }

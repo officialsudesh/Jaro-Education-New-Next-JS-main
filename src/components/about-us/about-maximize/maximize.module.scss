@@ -1,0 +1,38 @@
+.maximizeBanner {
+  @media only screen and (width <= 767px) {
+    height: 285px;
+    object-fit: cover;
+    border-radius: 32px;
+    object-position: center;
+  }
+}
+
+.maximizeCard {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 100px;
+  width: 405px;
+
+  @media only screen and (width <= 767px) {
+    top: 60%;
+    left: 0;
+    right: 0;
+    padding: 0 24px;
+    width: auto;
+  }
+
+  h6 {
+    color: #f5f5f5;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 16px;
+    font-family: var(--raleway-ff);
+
+    // text-transform: capitalize;
+    @media only screen and (width <= 767px) {
+      font-size: 24px;
+    }
+  }
+}

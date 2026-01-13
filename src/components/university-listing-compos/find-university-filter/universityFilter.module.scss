@@ -1,0 +1,40 @@
+.findUniversity {
+  background-color: #001666;
+  height: 290px;
+
+  @media screen and (width <= 768px) {
+    height: 300px;
+    border-radius: 32px;
+    margin: 0 10px;
+  }
+
+  &__wrapper {
+    padding-top: 40px;
+    max-width: 1224px;
+    margin: auto;
+
+    .heading {
+      color: var(--color-white-solid, #fff);
+      font-family: var(--raleway-variable);
+      font-size: 36px;
+      font-weight: var(--fw-500);
+
+      span {
+        color: var(--yellow);
+      }
+
+      @media screen and (width <= 768px) {
+        font-size: 24px;
+      }
+    }
+
+    .description {
+      margin-bottom: 80px;
+
+      @media screen and (width <= 768px) {
+        font-size: 16px;
+        margin-bottom: 28px;
+      }
+    }
+  }
+}

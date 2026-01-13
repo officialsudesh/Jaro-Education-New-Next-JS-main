@@ -1,0 +1,13 @@
+.content {
+  h1 {
+    span {
+      color: var(--blue);
+    }
+  }
+
+  p {
+    @media screen and (width <= 768px) {
+      font-size: 18px;
+    }
+  }
+}

@@ -1,0 +1,46 @@
+.onlinemba{
+    padding: 0 32px;  
+    margin-bottom: 52px;
+    position: relative;
+    z-index: 1;
+
+    @media screen and (width <= 768px) {padding: 0 16px;}
+
+    .bg_blueee{
+        background-color: #0029A6;
+        border-radius: 32px;
+        padding: 80px 80px 20px;
+
+        h2{
+            font-size: 36px;
+            margin-bottom: 60px;
+            span{color: #FFCF24;}
+
+            @media screen and (width <= 768px) {font-size: 24px; margin-bottom: 24px;}
+        }
+
+        .gridss{
+            column-count: 4;
+            column-gap: 68px;
+
+            .gridss_card{
+                padding-bottom: 68px;
+
+                @media screen and (width <= 768px) {padding-bottom: 32px;}
+
+                h5{
+                    font-weight: 700;
+
+                    @media screen and (width <= 768px) { font-size: 24px;}
+                }
+                p{max-width: 238px;}
+            }
+
+            @media screen and (width <= 768px) { column-count: unset;}
+        }
+
+        @media screen and (width <= 768px) {padding: 32px 32px 0;}
+    }
+
+    @media screen and (width <= 768px) {margin-bottom: 0;}
+}

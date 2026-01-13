@@ -1,0 +1,84 @@
+.learnersSec {
+  h3 {
+    @media screen and (width <= 767px) {
+      font-size: 36px;
+    }
+
+    span {
+      color: #0029a6;
+    }
+  }
+
+  .hrule {
+    border-top: 2px solid var(--black);
+    max-width: 220px;
+    margin: 56px auto;
+
+    @media screen and (width <= 768px) {
+      margin: 32px auto;
+    }
+  }
+
+  .slidercontent {
+    // max-width: 500px;
+    h5 {
+      color: #1d1d1c;
+      font-size: 36px;
+      line-height: 140%;
+
+      span {
+        color: #56699d;
+      }
+
+      @media screen and (width <= 768px) {
+        font-size: 18px;
+      }
+    }
+
+    h6 {
+      color: #828280;
+      font-size: 20px;
+      line-height: 170%;
+    }
+
+    p {
+      color: #1f1a17;
+    }
+  }
+}
+
+.learners_video {
+  // background-color: rgb(46, 46, 46);
+  position: relative;
+  height: 100%;
+
+  .poster {
+    position: relative;
+    height: 260px;
+
+    @media screen and (width <= 768px) {
+      height: 100%;
+    }
+
+    .playButton {
+      position: absolute;
+      bottom: 56px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+
+  .controls {
+    max-width: 66px;
+    position: absolute;
+    display: flex;
+    gap: 8px;
+    color: var(--white);
+    bottom: 20px;
+    left: 16px;
+    cursor: pointer;
+    z-index: 1;
+    background: black;
+    padding: 2px;
+  }
+}

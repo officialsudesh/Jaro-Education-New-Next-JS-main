@@ -1,0 +1,18 @@
+@use "../../../styles/customStyles/functions";
+
+.jar-tabs-container {
+    display: grid;
+
+    @include functions.respond(small) {
+        gap: 25px;
+        grid-template-columns: minmax(0, 243px) 1fr;
+        align-items: flex-start;
+    }
+}
+
+.jar-industry-heading {
+    @include functions.respond(mobile) {
+        font-size: 32px !important;
+        line-height: 48px;
+    }
+}

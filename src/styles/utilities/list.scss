@@ -1,0 +1,129 @@
+@use "../../styles/customStyles/functions";
+
+.jar-blocklist {
+  p {
+    margin-bottom: 18px;
+    text-align: justify;
+    font-size: 16px;
+    color: var(--sixth_black);
+    line-height: 1.5;
+  }
+
+  ul {
+    display: grid;
+    padding-left: 22px;
+
+    // gap: 30px;
+    @include functions.respond(mobile) {
+      padding-left: 1.5rem;
+    }
+  }
+
+  li {
+    list-style-type: disc;
+    line-height: 20px;
+    color: var(--sixth_black);
+    position: relative;
+    font-size: 12px;
+
+    @include functions.respond(small) {
+      font-size: 16px;
+      line-height: 25px;
+    }
+  }
+
+  &--stars {
+    ul {
+      gap: 17px;
+
+      li {
+        position: relative;
+        list-style-type: none;
+        padding-left: 1.8rem;
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          background: url("../../../public/svgs/details/star.svg") no-repeat;
+          height: 16px;
+          width: 16px;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+    }
+  }
+
+  &--tick {
+    ul {
+      gap: 20px;
+      padding-left: 5px;
+
+      @include functions.respond(mobile) {
+        gap: 10px;
+        padding-left: 0 !important;
+      }
+    }
+
+    li {
+      color: var(--white);
+      position: relative;
+      list-style-type: none;
+      padding-left: 28px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        height: 20px;
+        top: 55%;
+        transform: translateY(-50%);
+        left: 0;
+        width: 20px;
+        background: url("../../../public/svgs/tick.svg") no-repeat;
+      }
+    }
+  }
+}
+
+.jar-stars-sec {
+  ul {
+    @include functions.respond(mobile) {
+      padding-left: 0 !important;
+    }
+
+    li {
+      padding-left: 2rem;
+
+      &::before {
+        height: 24px;
+        width: 24px;
+        background: url("../../../public/svgs/star-icon.svg") no-repeat !important;
+      }
+    }
+  }
+}
+
+.aboutextraImgContent {
+  .jar-blocklist {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    ul {
+      padding-left: 22px;
+
+      li {
+        p {
+          text-align: center;
+        }
+
+        &:last-child {
+          &::before {
+            background: none;
+          }
+        }
+      }
+    }
+  }
+}

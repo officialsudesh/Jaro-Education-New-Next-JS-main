@@ -1,0 +1,98 @@
+.corporate_banner h4 {
+  font-size: 64px;
+  font-weight: 600;
+  font-family: var(--raleway-ff);
+  line-height: 1.4;
+}
+@media only screen and (max-width: 767px) {
+  .corporate_banner h4 {
+    font-size: 32px;
+    text-align: center;
+  }
+}
+.corporate_banner h4 span {
+  color: #000;
+}
+.corporate_banner h4 span span:nth-child(1) {
+  color: #0029A6;
+}
+.corporate_banner h4 span span:nth-child(2) {
+  color: #F63D44;
+}
+.corporate_banner p {
+  color: #000;
+  font-size: 24px;
+  line-height: 1.4;
+  margin: 32px 0 28px 0;
+  width: 100%;
+  max-width: 330px;
+}
+@media only screen and (max-width: 767px) {
+  .corporate_banner p {
+    font-size: 16px;
+    text-align: center;
+    margin: 16px auto 34px;
+  }
+}
+.corporate_banner .explore_university {
+  padding: 24px;
+  border-radius: 32px;
+  background-color: #F1F5F9;
+  box-shadow: -1px -1px 0px 0px #FFF inset, -2px -2px 2px 0px #B8CCE0 inset, -1px -1px 0px 0px #FFF, -2px -2px 2px 0px #B8CCE0;
+  display: inline-block;
+  transition: 0.5s all ease;
+  width: 368px;
+}
+@media only screen and (max-width: 767px) {
+  .corporate_banner .explore_university {
+    width: 100%;
+  }
+}
+.corporate_banner .explore_university span {
+  color: #000;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 300;
+  border-radius: 24px;
+  background-color: #FFF;
+  box-shadow: 8px 8px 16px 0px #DCDCDC, -8px -8px 16px 0px #FFF;
+  padding: 16px 32px;
+  display: inline-block;
+  text-align: center;
+  transition: 0.5s all ease;
+  width: 100%;
+}
+@media only screen and (max-width: 767px) {
+  .corporate_banner .explore_university span {
+    font-size: 16px;
+    width: 100%;
+  }
+}
+.corporate_banner .explore_university:hover {
+  width: 100%;
+  transition: 0.5s ease;
+}
+.corporate_banner .explore_university:hover span {
+  width: 100%;
+  transition: width 0.5s;
+  background-color: #FFE043;
+  text-align: center;
+  transition: 0.8s ease;
+}
+.corporate_banner h6 {
+  color: #666;
+  font-size: 16px;
+  font-weight: 400;
+  margin: 58px 0 24px 0;
+}
+@media only screen and (max-width: 767px) {
+  .corporate_banner h6 {
+    text-align: center;
+    margin-top: 32px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .corporate_banner .zero_pad {
+    padding: 0;
+  }
+}/*# sourceMappingURL=banner.module.css.map */
